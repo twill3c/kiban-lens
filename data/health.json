@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T08:12:23Z",
+ "generated_at": "2026-12-04T21:14:35Z",
  "healthy": 18,
  "total": 23,
  "thresholds": {
@@ -11,8 +11,8 @@
    "id": "deepseek",
    "name": "DeepSeek",
    "status": "failing",
-   "detail": "18 回連続で取得に失敗(最後の成功: 2026-11-23)",
-   "fail_streak": 18,
+   "detail": "19 回連続で取得に失敗(最後の成功: 2026-11-23)",
+   "fail_streak": 19,
    "latest": "2026-11-13",
    "days_since_latest": 21,
    "source_url": "https://api-docs.deepseek.com/news/"
@@ -21,8 +21,8 @@
    "id": "tencent",
    "name": "Tencent(混元)",
    "status": "failing",
-   "detail": "28 回連続で取得に失敗(最後の成功: 2026-11-18)",
-   "fail_streak": 28,
+   "detail": "29 回連続で取得に失敗(最後の成功: 2026-11-18)",
+   "fail_streak": 29,
    "latest": "2026-11-16",
    "days_since_latest": 18,
    "source_url": "https://www.tencent.com/zh-cn/newsroom/all-news/"
@@ -63,8 +63,8 @@
    "id": "deepseek",
    "name": "DeepSeek",
    "status": "failing",
-   "detail": "18 回連続で取得に失敗(最後の成功: 2026-11-23)",
-   "fail_streak": 18,
+   "detail": "19 回連続で取得に失敗(最後の成功: 2026-11-23)",
+   "fail_streak": 19,
    "latest": "2026-11-13",
    "days_since_latest": 21,
    "source_url": "https://api-docs.deepseek.com/news/"
@@ -73,8 +73,8 @@
    "id": "tencent",
    "name": "Tencent(混元)",
    "status": "failing",
-   "detail": "28 回連続で取得に失敗(最後の成功: 2026-11-18)",
-   "fail_streak": 28,
+   "detail": "29 回連続で取得に失敗(最後の成功: 2026-11-18)",
+   "fail_streak": 29,
    "latest": "2026-11-16",
    "days_since_latest": 18,
    "source_url": "https://www.tencent.com/zh-cn/newsroom/all-news/"
@@ -164,7 +164,7 @@
    "name": "Google DeepMind",
    "status": "healthy",
    "detail": "最新記事 2026-12-01",
-   "fail_streak": 1,
+   "fail_streak": 2,
    "latest": "2026-12-01",
    "days_since_latest": 3,
    "source_url": "https://deepmind.google/blog/"
@@ -233,10 +233,10 @@
    "id": "openai",
    "name": "OpenAI",
    "status": "healthy",
-   "detail": "最新記事 2026-12-03",
+   "detail": "最新記事 2026-12-04",
    "fail_streak": 0,
-   "latest": "2026-12-03",
-   "days_since_latest": 1,
+   "latest": "2026-12-04",
+   "days_since_latest": 0,
    "source_url": "https://openai.com/news/"
   },
   {
