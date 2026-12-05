@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T08:30:19Z",
- "healthy": 18,
+ "generated_at": "2026-12-05T20:57:17Z",
+ "healthy": 17,
  "total": 23,
  "thresholds": {
   "fail_streak_alert": 4,
@@ -8,11 +8,21 @@
  },
  "issues": [
   {
+   "id": "deepmind",
+   "name": "Google DeepMind",
+   "status": "failing",
+   "detail": "4 回連続で取得に失敗(最後の成功: 2026-12-03)",
+   "fail_streak": 4,
+   "latest": "2026-12-01",
+   "days_since_latest": 4,
+   "source_url": "https://deepmind.google/blog/"
+  },
+  {
    "id": "deepseek",
    "name": "DeepSeek",
    "status": "failing",
-   "detail": "20 回連続で取得に失敗(最後の成功: 2026-11-23)",
-   "fail_streak": 20,
+   "detail": "21 回連続で取得に失敗(最後の成功: 2026-11-23)",
+   "fail_streak": 21,
    "latest": "2026-11-13",
    "days_since_latest": 22,
    "source_url": "https://api-docs.deepseek.com/news/"
@@ -21,8 +31,8 @@
    "id": "tencent",
    "name": "Tencent(混元)",
    "status": "failing",
-   "detail": "30 回連続で取得に失敗(最後の成功: 2026-11-18)",
-   "fail_streak": 30,
+   "detail": "31 回連続で取得に失敗(最後の成功: 2026-11-18)",
+   "fail_streak": 31,
    "latest": "2026-11-16",
    "days_since_latest": 19,
    "source_url": "https://www.tencent.com/zh-cn/newsroom/all-news/"
@@ -60,11 +70,21 @@
  ],
  "companies": [
   {
+   "id": "deepmind",
+   "name": "Google DeepMind",
+   "status": "failing",
+   "detail": "4 回連続で取得に失敗(最後の成功: 2026-12-03)",
+   "fail_streak": 4,
+   "latest": "2026-12-01",
+   "days_since_latest": 4,
+   "source_url": "https://deepmind.google/blog/"
+  },
+  {
    "id": "deepseek",
    "name": "DeepSeek",
    "status": "failing",
-   "detail": "20 回連続で取得に失敗(最後の成功: 2026-11-23)",
-   "fail_streak": 20,
+   "detail": "21 回連続で取得に失敗(最後の成功: 2026-11-23)",
+   "fail_streak": 21,
    "latest": "2026-11-13",
    "days_since_latest": 22,
    "source_url": "https://api-docs.deepseek.com/news/"
@@ -73,8 +93,8 @@
    "id": "tencent",
    "name": "Tencent(混元)",
    "status": "failing",
-   "detail": "30 回連続で取得に失敗(最後の成功: 2026-11-18)",
-   "fail_streak": 30,
+   "detail": "31 回連続で取得に失敗(最後の成功: 2026-11-18)",
+   "fail_streak": 31,
    "latest": "2026-11-16",
    "days_since_latest": 19,
    "source_url": "https://www.tencent.com/zh-cn/newsroom/all-news/"
@@ -123,10 +143,10 @@
    "id": "anthropic",
    "name": "Anthropic",
    "status": "healthy",
-   "detail": "最新記事 2026-12-02",
+   "detail": "最新記事 2026-12-05",
    "fail_streak": 0,
-   "latest": "2026-12-02",
-   "days_since_latest": 3,
+   "latest": "2026-12-05",
+   "days_since_latest": 0,
    "source_url": "https://www.anthropic.com/news"
   },
   {
@@ -158,16 +178,6 @@
    "latest": "2026-12-04",
    "days_since_latest": 1,
    "source_url": "https://www.cyberagent.co.jp/news/"
-  },
-  {
-   "id": "deepmind",
-   "name": "Google DeepMind",
-   "status": "healthy",
-   "detail": "最新記事 2026-12-01",
-   "fail_streak": 3,
-   "latest": "2026-12-01",
-   "days_since_latest": 4,
-   "source_url": "https://deepmind.google/blog/"
   },
   {
    "id": "elyza",
@@ -233,10 +243,10 @@
    "id": "openai",
    "name": "OpenAI",
    "status": "healthy",
-   "detail": "最新記事 2026-12-04",
+   "detail": "最新記事 2026-12-05",
    "fail_streak": 0,
-   "latest": "2026-12-04",
-   "days_since_latest": 1,
+   "latest": "2026-12-05",
+   "days_since_latest": 0,
    "source_url": "https://openai.com/news/"
   },
   {
