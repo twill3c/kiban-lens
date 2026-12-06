@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-05T20:57:17Z",
+ "generated_at": "2026-12-06T08:17:09Z",
  "companies": [
   {
    "id": "openai",
    "name": "OpenAI",
    "source_url": "https://openai.com/news/",
-   "fetched_at": "2026-12-05T20:57:17Z",
+   "fetched_at": "2026-12-06T08:17:09Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-05T20:57:17Z",
+   "last_ok_at": "2026-12-06T08:17:09Z",
    "items": [
     {
      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -41,10 +41,10 @@
    "id": "anthropic",
    "name": "Anthropic",
    "source_url": "https://www.anthropic.com/news",
-   "fetched_at": "2026-12-05T20:57:17Z",
+   "fetched_at": "2026-12-06T08:17:09Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-05T20:57:17Z",
+   "last_ok_at": "2026-12-06T08:17:09Z",
    "items": [
     {
      "title": "Announcements",
@@ -79,7 +79,7 @@
    "source_url": "https://deepmind.google/blog/",
    "fetched_at": "2026-12-03T08:21:57Z",
    "ok": false,
-   "fail_streak": 4,
+   "fail_streak": 5,
    "last_ok_at": "2026-12-03T08:21:57Z",
    "items": [
     {
@@ -113,10 +113,10 @@
    "id": "meta",
    "name": "Meta AI",
    "source_url": "https://ai.meta.com/blog/",
-   "fetched_at": "2026-12-05T20:57:17Z",
+   "fetched_at": "2026-12-06T08:17:09Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-05T20:57:17Z",
+   "last_ok_at": "2026-12-06T08:17:09Z",
    "items": [
     {
      "title": "Introducing Muse Spark 1.1",
@@ -149,10 +149,10 @@
    "id": "xai",
    "name": "xAI",
    "source_url": "https://x.ai/news",
-   "fetched_at": "2026-12-05T20:57:17Z",
+   "fetched_at": "2026-12-06T08:17:09Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-05T20:57:17Z",
+   "last_ok_at": "2026-12-06T08:17:09Z",
    "items": [
     {
      "title": "Introducing Grok 4.7",
@@ -185,10 +185,10 @@
    "id": "microsoft",
    "name": "Microsoft",
    "source_url": "https://news.microsoft.com/source/topics/ai/",
-   "fetched_at": "2026-12-05T20:57:17Z",
+   "fetched_at": "2026-12-06T08:17:09Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-05T20:57:17Z",
+   "last_ok_at": "2026-12-06T08:17:09Z",
    "items": [
     {
      "title": "A philosopher’s take on AI: Responsibility must rest in human hands",
@@ -223,7 +223,7 @@
    "source_url": "https://api-docs.deepseek.com/news/",
    "fetched_at": "2026-11-23T08:18:46Z",
    "ok": false,
-   "fail_streak": 21,
+   "fail_streak": 22,
    "last_ok_at": "2026-11-23T08:18:46Z",
    "items": [
     {
@@ -257,10 +257,10 @@
    "id": "qwen",
    "name": "Alibaba(Qwen)",
    "source_url": "https://qwen.ai/blog",
-   "fetched_at": "2026-12-05T20:57:17Z",
+   "fetched_at": "2026-12-06T08:17:09Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-05T20:57:17Z",
+   "last_ok_at": "2026-12-06T08:17:09Z",
    "items": [
     {
      "title": "Qwen3Guard: Real-time Safety for Your Token Stream",
@@ -293,10 +293,10 @@
    "id": "moonshot",
    "name": "Moonshot AI(Kimi)",
    "source_url": "https://www.kimi.ai/blog/",
-   "fetched_at": "2026-12-05T20:57:17Z",
+   "fetched_at": "2026-12-06T08:17:09Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-05T20:57:17Z",
+   "last_ok_at": "2026-12-06T08:17:09Z",
    "items": [
     {
      "title": "Kimi K3.1 Pro Tech Blog: Advancing Open Intelligence",
@@ -329,10 +329,10 @@
    "id": "zhipu",
    "name": "Zhipu AI(GLM)",
    "source_url": "https://zhipuai.cn/zh/news",
-   "fetched_at": "2026-12-05T20:57:17Z",
+   "fetched_at": "2026-12-06T08:17:09Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-05T20:57:17Z",
+   "last_ok_at": "2026-12-06T08:17:09Z",
    "items": [
     {
      "title": "智谱首份业绩报告发布，探索AGI智能上界",
@@ -365,10 +365,10 @@
    "id": "bytedance",
    "name": "ByteDance Seed(豆包)",
    "source_url": "https://seed.bytedance.com/en/blog",
-   "fetched_at": "2026-12-05T20:57:17Z",
+   "fetched_at": "2026-12-06T08:17:09Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-05T20:57:17Z",
+   "last_ok_at": "2026-12-06T08:17:09Z",
    "items": [
     {
      "title": "Introducing Seed Audio 1.5: Audio Creation for Professional Production",
@@ -401,10 +401,10 @@
    "id": "baidu",
    "name": "Baidu(ERNIE)",
    "source_url": "https://home.baidu.com/home/index/news_list",
-   "fetched_at": "2026-12-05T20:57:17Z",
+   "fetched_at": "2026-12-06T08:17:09Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-05T20:57:17Z",
+   "last_ok_at": "2026-12-06T08:17:09Z",
    "items": [
     {
      "title": "“期待尽快引入我们国家！”CVF-V20政要团组体验萝卜快跑",
@@ -439,7 +439,7 @@
    "source_url": "https://www.tencent.com/zh-cn/newsroom/all-news/",
    "fetched_at": "2026-11-18T07:58:55Z",
    "ok": false,
-   "fail_streak": 31,
+   "fail_streak": 32,
    "last_ok_at": "2026-11-18T07:58:55Z",
    "items": [
     {
@@ -473,10 +473,10 @@
    "id": "sbintuitions",
    "name": "SB Intuitions",
    "source_url": "https://www.sbintuitions.co.jp/news/",
-   "fetched_at": "2026-12-05T20:57:17Z",
+   "fetched_at": "2026-12-06T08:17:09Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-05T20:57:17Z",
+   "last_ok_at": "2026-12-06T08:17:09Z",
    "items": [
     {
      "title": "DevRel日記#9 RAG × ASRデモを作ってみた！全てSB Intuitionsのモデルで完結！「声で検索して、声で答えてもらう。」  Part 1",
@@ -509,10 +509,10 @@
    "id": "ntt",
    "name": "NTT(tsuzumi)",
    "source_url": "https://group.ntt/jp/newsrelease/",
-   "fetched_at": "2026-12-05T20:57:17Z",
+   "fetched_at": "2026-12-06T08:17:09Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-05T20:57:17Z",
+   "last_ok_at": "2026-12-06T08:17:09Z",
    "items": [
     {
      "title": "自己株式の取得状況に関するお知らせ（会社法第165条第2項の規定による定款の定めに基づく自己株式の取得）",
@@ -545,10 +545,10 @@
    "id": "pfn",
    "name": "Preferred Networks(PLaMo)",
    "source_url": "https://www.preferred.jp/ja/news/",
-   "fetched_at": "2026-12-05T20:57:17Z",
+   "fetched_at": "2026-12-06T08:17:09Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-05T20:57:17Z",
+   "last_ok_at": "2026-12-06T08:17:09Z",
    "items": [
     {
      "title": "PFN 2028年入社 第2期 新卒採用 募集開始 - 株式会社Preferred Networks",
@@ -581,10 +581,10 @@
    "id": "sakana",
    "name": "Sakana AI",
    "source_url": "https://sakana.ai/blog/",
-   "fetched_at": "2026-12-05T20:57:17Z",
+   "fetched_at": "2026-12-06T08:17:09Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-05T20:57:17Z",
+   "last_ok_at": "2026-12-06T08:17:09Z",
    "items": [
     {
      "title": "スタートアップ向け「Sakana Startup Program」を開始、Antlerが初のエコシステムパートナーに",
@@ -617,10 +617,10 @@
    "id": "elyza",
    "name": "ELYZA",
    "source_url": "https://elyza.ai/news",
-   "fetched_at": "2026-12-05T20:57:17Z",
+   "fetched_at": "2026-12-06T08:17:09Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-05T20:57:17Z",
+   "last_ok_at": "2026-12-06T08:17:09Z",
    "items": [
     {
      "title": "フィジカルAIを推進する新会社「ELYZA Robotics」事業開始 〜2030年度までに研究開発へ300億円を投資、ロボット1,000台以上の導入を目指す〜",
@@ -653,10 +653,10 @@
    "id": "llmjp",
    "name": "LLM-jp(国立情報学研究所)",
    "source_url": "https://llm-jp.nii.ac.jp/news/",
-   "fetched_at": "2026-12-05T20:57:17Z",
+   "fetched_at": "2026-12-06T08:17:09Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-05T20:57:17Z",
+   "last_ok_at": "2026-12-06T08:17:09Z",
    "items": [
     {
      "title": "EMNLP 2026におけるLLMC関係研究者の発表論文",
@@ -689,10 +689,10 @@
    "id": "cyberagent",
    "name": "CyberAgent(CALM)",
    "source_url": "https://www.cyberagent.co.jp/news/",
-   "fetched_at": "2026-12-05T20:57:17Z",
+   "fetched_at": "2026-12-06T08:17:09Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-05T20:57:17Z",
+   "last_ok_at": "2026-12-06T08:17:09Z",
    "items": [
     {
      "title": "ABEMAオリジナルドラマ『MISS KING / ミス・キング』で主演を務めたのん、 『アジアン・アカデミー・クリエイティブ・アワード 2026』の「主演女優部門」で“グランプリ”の最優秀賞を受賞",
@@ -725,10 +725,10 @@
    "id": "stockmark",
    "name": "Stockmark",
    "source_url": "https://stockmark.co.jp/news",
-   "fetched_at": "2026-12-05T20:57:17Z",
+   "fetched_at": "2026-12-06T08:17:09Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-05T20:57:17Z",
+   "last_ok_at": "2026-12-06T08:17:09Z",
    "items": [
     {
      "title": "日本を代表する16社がストックマークと「AI-Ready化」を開始『日本企業の暗黙知/社内データ AI-Ready化プロジェクト』",
@@ -761,10 +761,10 @@
    "id": "abeja",
    "name": "ABEJA",
    "source_url": "https://www.abejainc.com/news",
-   "fetched_at": "2026-12-05T20:57:17Z",
+   "fetched_at": "2026-12-06T08:17:09Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-05T20:57:17Z",
+   "last_ok_at": "2026-12-06T08:17:09Z",
    "items": [
     {
      "title": "ABEJAのデータサイエンティスト、Kaggleで開催されたコンペティション「2026 IEEE Big Data-Traffic Flow Bench」で3位に入賞",
@@ -797,10 +797,10 @@
    "id": "fujitsu",
    "name": "富士通(Takane)",
    "source_url": "https://global.fujitsu/ja-jp/pr/news",
-   "fetched_at": "2026-12-05T20:57:17Z",
+   "fetched_at": "2026-12-06T08:17:09Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-05T20:57:17Z",
+   "last_ok_at": "2026-12-06T08:17:09Z",
    "items": [
     {
      "title": "計算資源制約を打破するAIアーキテクチャ「Fujitsu Kozuchi PHOTON」とモデル変換技術でTransformerのLLMを10倍高速化",
