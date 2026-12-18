@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-18T05:58:24Z",
+ "generated_at": "2026-12-18T13:26:53Z",
  "companies": [
   {
    "id": "openai",
    "name": "OpenAI",
    "source_url": "https://openai.com/news/",
-   "fetched_at": "2026-12-18T05:58:24Z",
+   "fetched_at": "2026-12-18T13:26:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-18T05:58:24Z",
+   "last_ok_at": "2026-12-18T13:26:53Z",
    "items": [
     {
      "title": "Global post-election report",
@@ -41,10 +41,10 @@
    "id": "anthropic",
    "name": "Anthropic",
    "source_url": "https://www.anthropic.com/news",
-   "fetched_at": "2026-12-18T05:58:24Z",
+   "fetched_at": "2026-12-18T13:26:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-18T05:58:24Z",
+   "last_ok_at": "2026-12-18T13:26:53Z",
    "items": [
     {
      "title": "Announcements",
@@ -78,8 +78,8 @@
    "name": "Google DeepMind",
    "source_url": "https://deepmind.google/blog/",
    "fetched_at": "2026-12-18T05:58:24Z",
-   "ok": true,
-   "fail_streak": 0,
+   "ok": false,
+   "fail_streak": 1,
    "last_ok_at": "2026-12-18T05:58:24Z",
    "items": [
     {
@@ -113,10 +113,10 @@
    "id": "meta",
    "name": "Meta AI",
    "source_url": "https://ai.meta.com/blog/",
-   "fetched_at": "2026-12-18T05:58:24Z",
+   "fetched_at": "2026-12-18T13:26:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-18T05:58:24Z",
+   "last_ok_at": "2026-12-18T13:26:53Z",
    "items": [
     {
      "title": "Introducing Muse Spark 1.1",
@@ -149,10 +149,10 @@
    "id": "xai",
    "name": "xAI",
    "source_url": "https://x.ai/news",
-   "fetched_at": "2026-12-18T05:58:24Z",
+   "fetched_at": "2026-12-18T13:26:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-18T05:58:24Z",
+   "last_ok_at": "2026-12-18T13:26:53Z",
    "items": [
     {
      "title": "Introducing Grok 4.7",
@@ -185,10 +185,10 @@
    "id": "microsoft",
    "name": "Microsoft",
    "source_url": "https://news.microsoft.com/source/topics/ai/",
-   "fetched_at": "2026-12-18T05:58:24Z",
+   "fetched_at": "2026-12-18T13:26:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-18T05:58:24Z",
+   "last_ok_at": "2026-12-18T13:26:53Z",
    "items": [
     {
      "title": "A philosopher’s take on AI: Responsibility must rest in human hands",
@@ -223,7 +223,7 @@
    "source_url": "https://api-docs.deepseek.com/news/",
    "fetched_at": "2026-11-23T08:18:46Z",
    "ok": false,
-   "fail_streak": 41,
+   "fail_streak": 42,
    "last_ok_at": "2026-11-23T08:18:46Z",
    "items": [
     {
@@ -257,10 +257,10 @@
    "id": "qwen",
    "name": "Alibaba(Qwen)",
    "source_url": "https://qwen.ai/blog",
-   "fetched_at": "2026-12-18T05:58:24Z",
+   "fetched_at": "2026-12-18T13:26:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-18T05:58:24Z",
+   "last_ok_at": "2026-12-18T13:26:53Z",
    "items": [
     {
      "title": "Qwen3Guard: Real-time Safety for Your Token Stream",
@@ -293,15 +293,15 @@
    "id": "moonshot",
    "name": "Moonshot AI(Kimi)",
    "source_url": "https://www.kimi.ai/blog/",
-   "fetched_at": "2026-12-18T05:58:24Z",
+   "fetched_at": "2026-12-18T13:26:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-18T05:58:24Z",
+   "last_ok_at": "2026-12-18T13:26:53Z",
    "items": [
     {
      "title": "Kimi K3.1 Pro Tech Blog: Advancing Open Intelligence",
      "url": "https://www.kimi.ai/blog/kimi-k3-1-pro",
-     "date": "2026-10-24"
+     "date": ""
     },
     {
      "title": "Kimi K3 Tech Blog: Open Frontier Intelligence",
@@ -329,10 +329,10 @@
    "id": "zhipu",
    "name": "Zhipu AI(GLM)",
    "source_url": "https://zhipuai.cn/zh/news",
-   "fetched_at": "2026-12-18T05:58:24Z",
+   "fetched_at": "2026-12-18T13:26:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-18T05:58:24Z",
+   "last_ok_at": "2026-12-18T13:26:53Z",
    "items": [
     {
      "title": "智谱首份业绩报告发布，探索AGI智能上界",
@@ -342,7 +342,7 @@
     {
      "title": "智谱（02513.HK）公布2025年度业绩发布会安排",
      "url": "https://zhipuai.cn/zh/news/151",
-     "date": "2026-03-30"
+     "date": ""
     },
     {
      "title": "中关村自主大模型产业联盟第一次会员大会 结果公示",
@@ -365,10 +365,10 @@
    "id": "bytedance",
    "name": "ByteDance Seed(豆包)",
    "source_url": "https://seed.bytedance.com/en/blog",
-   "fetched_at": "2026-12-18T05:58:24Z",
+   "fetched_at": "2026-12-18T13:26:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-18T05:58:24Z",
+   "last_ok_at": "2026-12-18T13:26:53Z",
    "items": [
     {
      "title": "Introducing Seed3D 3.0: Finer Detail, More Control",
@@ -401,10 +401,10 @@
    "id": "baidu",
    "name": "Baidu(ERNIE)",
    "source_url": "https://home.baidu.com/home/index/news_list",
-   "fetched_at": "2026-12-18T05:58:24Z",
+   "fetched_at": "2026-12-18T13:26:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-18T05:58:24Z",
+   "last_ok_at": "2026-12-18T13:26:53Z",
    "items": [
     {
      "title": "“期待尽快引入我们国家！”CVF-V20政要团组体验萝卜快跑",
@@ -439,7 +439,7 @@
    "source_url": "https://www.tencent.com/zh-cn/newsroom/all-news/",
    "fetched_at": "2026-11-18T07:58:55Z",
    "ok": false,
-   "fail_streak": 51,
+   "fail_streak": 52,
    "last_ok_at": "2026-11-18T07:58:55Z",
    "items": [
     {
@@ -473,10 +473,10 @@
    "id": "sbintuitions",
    "name": "SB Intuitions",
    "source_url": "https://www.sbintuitions.co.jp/news/",
-   "fetched_at": "2026-12-18T05:58:24Z",
+   "fetched_at": "2026-12-18T13:26:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-18T05:58:24Z",
+   "last_ok_at": "2026-12-18T13:26:53Z",
    "items": [
     {
      "title": "DevRel日記#10 RAG × ASRデモを作ってみた！全てSB Intuitionsのモデルで完結！「声で検索して、声で答えてもらう。」  Part 2",
@@ -509,10 +509,10 @@
    "id": "ntt",
    "name": "NTT(tsuzumi)",
    "source_url": "https://group.ntt/jp/newsrelease/",
-   "fetched_at": "2026-12-18T05:58:24Z",
+   "fetched_at": "2026-12-18T13:26:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-18T05:58:24Z",
+   "last_ok_at": "2026-12-18T13:26:53Z",
    "items": [
     {
      "title": "波長帯域の拡張により、既設光ファイバ網の伝送容量を約5倍に拡大する光伝送技術を実証 ～波長帯一括変換技術により、光ファイバの伝送特性に応じた柔軟な利用波長帯の選択を実現～",
@@ -545,10 +545,10 @@
    "id": "pfn",
    "name": "Preferred Networks(PLaMo)",
    "source_url": "https://www.preferred.jp/ja/news/",
-   "fetched_at": "2026-12-18T05:58:24Z",
+   "fetched_at": "2026-12-18T13:26:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-18T05:58:24Z",
+   "last_ok_at": "2026-12-18T13:26:53Z",
    "items": [
     {
      "title": "当社システムへの不正アクセスに関するお知らせ（第２報） - 株式会社Preferred Networks",
@@ -581,10 +581,10 @@
    "id": "sakana",
    "name": "Sakana AI",
    "source_url": "https://sakana.ai/blog/",
-   "fetched_at": "2026-12-18T05:58:24Z",
+   "fetched_at": "2026-12-18T13:26:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-18T05:58:24Z",
+   "last_ok_at": "2026-12-18T13:26:53Z",
    "items": [
     {
      "title": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents",
@@ -617,10 +617,10 @@
    "id": "elyza",
    "name": "ELYZA",
    "source_url": "https://elyza.ai/news",
-   "fetched_at": "2026-12-18T05:58:24Z",
+   "fetched_at": "2026-12-18T13:26:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-18T05:58:24Z",
+   "last_ok_at": "2026-12-18T13:26:53Z",
    "items": [
     {
      "title": "フィジカルAIを推進する新会社「ELYZA Robotics」事業開始 〜2030年度までに研究開発へ300億円を投資、ロボット1,000台以上の導入を目指す〜",
@@ -653,10 +653,10 @@
    "id": "llmjp",
    "name": "LLM-jp(国立情報学研究所)",
    "source_url": "https://llm-jp.nii.ac.jp/news/",
-   "fetched_at": "2026-12-18T05:58:24Z",
+   "fetched_at": "2026-12-18T13:26:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-18T05:58:24Z",
+   "last_ok_at": "2026-12-18T13:26:53Z",
    "items": [
     {
      "title": "第35回LLM勉強会",
@@ -689,11 +689,16 @@
    "id": "cyberagent",
    "name": "CyberAgent(CALM)",
    "source_url": "https://www.cyberagent.co.jp/news/",
-   "fetched_at": "2026-12-18T05:58:24Z",
+   "fetched_at": "2026-12-18T13:26:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-18T05:58:24Z",
+   "last_ok_at": "2026-12-18T13:26:53Z",
    "items": [
+    {
+     "title": "アニメ『チェンソーマン』初のスマートフォンゲーム 『チェンソーマン デビルクラッシュ』 12月18日（金）より全世界同時に事前登録を開始！",
+     "url": "https://www.cyberagent.co.jp/news/detail/id=34097",
+     "date": "2026-12-18"
+    },
     {
      "title": "複数の専門AIエージェントが連携　効果予測に基づいて広告クリエイティブを“毎日”制作する「極ホーダイ」シリーズを提供開始",
      "url": "https://www.cyberagent.co.jp/news/detail/id=34083",
@@ -713,11 +718,6 @@
      "title": "米国アカデミー賞公認・アジア最大級の国際短編映画祭「ショートショート フィルムフェスティバル & アジア 2027」 にて、3年目となる「サイバーエージェント縦型アワード for Creators & Cast」を開催",
      "url": "https://www.cyberagent.co.jp/news/detail/id=34090",
      "date": "2026-12-16"
-    },
-    {
-     "title": "沖田臥竜・大人気シリーズがついに完結！最新作が待望の映像化　 ABEMAオリジナルドラマ『インフォーマ最終章 -幻影遊戯-』 2027年2月10日（水）より配信決定！主演・桐谷健太と、佐野玲於のコンビが再集結",
-     "url": "https://www.cyberagent.co.jp/news/detail/id=34088",
-     "date": "2026-12-16"
     }
    ]
   },
@@ -725,10 +725,10 @@
    "id": "stockmark",
    "name": "Stockmark",
    "source_url": "https://stockmark.co.jp/news",
-   "fetched_at": "2026-12-18T05:58:24Z",
+   "fetched_at": "2026-12-18T13:26:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-18T05:58:24Z",
+   "last_ok_at": "2026-12-18T13:26:53Z",
    "items": [
     {
      "title": "日本を代表する16社がストックマークと「AI-Ready化」を開始『日本企業の暗黙知/社内データ AI-Ready化プロジェクト』",
@@ -761,11 +761,16 @@
    "id": "abeja",
    "name": "ABEJA",
    "source_url": "https://www.abejainc.com/news",
-   "fetched_at": "2026-12-18T05:58:24Z",
+   "fetched_at": "2026-12-18T13:26:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-18T05:58:24Z",
+   "last_ok_at": "2026-12-18T13:26:53Z",
    "items": [
+    {
+     "title": "ABEJA、富士山マガジンサービス株式の追加取得に関する契約を締結",
+     "url": "https://prtimes.jp/main/html/rd/p/000000247.000010628.html",
+     "date": "2026-12-18"
+    },
     {
      "title": "ABEJAのデータサイエンティスト、Kaggleで開催されたコンペティション「2026 IEEE Big Data-Traffic Flow Bench」で3位に入賞",
      "url": "https://prtimes.jp/main/html/rd/p/000000246.000010628.html",
@@ -785,11 +790,6 @@
      "title": "ABEJA、シンガポールのLyte Venturesと日本における不動産分野の合弁会社設立及びAI与信審査システムの共同開発等の検討に関するMoUを締結",
      "url": "https://prtimes.jp/main/html/rd/p/000000242.000010628.html",
      "date": "2026-11-09"
-    },
-    {
-     "title": "ABEJA、社内弁護士 兼 専門役員 AIガバナンス担当が弁護士ドットコム株式会社主催「BUSINESS LAWYERS AWARD 2026」にてグランプリおよび「先端技術部門」最優秀賞を受賞",
-     "url": "https://prtimes.jp/main/html/rd/p/000000241.000010628.html",
-     "date": "2026-11-06"
     }
    ]
   },
@@ -797,10 +797,10 @@
    "id": "fujitsu",
    "name": "富士通(Takane)",
    "source_url": "https://global.fujitsu/ja-jp/pr/news",
-   "fetched_at": "2026-12-18T05:58:24Z",
+   "fetched_at": "2026-12-18T13:26:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-18T05:58:24Z",
+   "last_ok_at": "2026-12-18T13:26:53Z",
    "items": [
     {
      "title": "富士通のSAPデリバリー知見とAIエージェント、SAPの技術を融合し、デリバリーサービスのスピードおよび品質向上を実現する「AI-Driven SAP Deliveryモデル」の確立を推進",

@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T05:58:24Z",
- "healthy": 17,
+ "generated_at": "2026-12-18T13:26:53Z",
+ "healthy": 16,
  "total": 23,
  "thresholds": {
   "fail_streak_alert": 4,
@@ -11,8 +11,8 @@
    "id": "deepseek",
    "name": "DeepSeek",
    "status": "failing",
-   "detail": "41 回連続で取得に失敗(最後の成功: 2026-11-23)",
-   "fail_streak": 41,
+   "detail": "42 回連続で取得に失敗(最後の成功: 2026-11-23)",
+   "fail_streak": 42,
    "latest": "2026-11-13",
    "days_since_latest": 35,
    "source_url": "https://api-docs.deepseek.com/news/"
@@ -21,8 +21,8 @@
    "id": "tencent",
    "name": "Tencent(混元)",
    "status": "failing",
-   "detail": "51 回連続で取得に失敗(最後の成功: 2026-11-18)",
-   "fail_streak": 51,
+   "detail": "52 回連続で取得に失敗(最後の成功: 2026-11-18)",
+   "fail_streak": 52,
    "latest": "2026-11-16",
    "days_since_latest": 32,
    "source_url": "https://www.tencent.com/zh-cn/newsroom/all-news/"
@@ -38,6 +38,16 @@
    "source_url": "https://ai.meta.com/blog/"
   },
   {
+   "id": "moonshot",
+   "name": "Moonshot AI(Kimi)",
+   "status": "stale",
+   "detail": "最新記事が 140 日前(2026-07-31)— 一覧を拾えていない可能性",
+   "fail_streak": 0,
+   "latest": "2026-07-31",
+   "days_since_latest": 140,
+   "source_url": "https://www.kimi.ai/blog/"
+  },
+  {
    "id": "qwen",
    "name": "Alibaba(Qwen)",
    "status": "stale",
@@ -51,10 +61,10 @@
    "id": "zhipu",
    "name": "Zhipu AI(GLM)",
    "status": "stale",
-   "detail": "最新記事が 263 日前(2026-03-30)— 一覧を拾えていない可能性",
+   "detail": "最新記事が 480 日前(2025-08-25)— 一覧を拾えていない可能性",
    "fail_streak": 0,
-   "latest": "2026-03-30",
-   "days_since_latest": 263,
+   "latest": "2025-08-25",
+   "days_since_latest": 480,
    "source_url": "https://zhipuai.cn/zh/news"
   },
   {
@@ -73,8 +83,8 @@
    "id": "deepseek",
    "name": "DeepSeek",
    "status": "failing",
-   "detail": "41 回連続で取得に失敗(最後の成功: 2026-11-23)",
-   "fail_streak": 41,
+   "detail": "42 回連続で取得に失敗(最後の成功: 2026-11-23)",
+   "fail_streak": 42,
    "latest": "2026-11-13",
    "days_since_latest": 35,
    "source_url": "https://api-docs.deepseek.com/news/"
@@ -83,8 +93,8 @@
    "id": "tencent",
    "name": "Tencent(混元)",
    "status": "failing",
-   "detail": "51 回連続で取得に失敗(最後の成功: 2026-11-18)",
-   "fail_streak": 51,
+   "detail": "52 回連続で取得に失敗(最後の成功: 2026-11-18)",
+   "fail_streak": 52,
    "latest": "2026-11-16",
    "days_since_latest": 32,
    "source_url": "https://www.tencent.com/zh-cn/newsroom/all-news/"
@@ -100,6 +110,16 @@
    "source_url": "https://ai.meta.com/blog/"
   },
   {
+   "id": "moonshot",
+   "name": "Moonshot AI(Kimi)",
+   "status": "stale",
+   "detail": "最新記事が 140 日前(2026-07-31)— 一覧を拾えていない可能性",
+   "fail_streak": 0,
+   "latest": "2026-07-31",
+   "days_since_latest": 140,
+   "source_url": "https://www.kimi.ai/blog/"
+  },
+  {
    "id": "qwen",
    "name": "Alibaba(Qwen)",
    "status": "stale",
@@ -113,10 +133,10 @@
    "id": "zhipu",
    "name": "Zhipu AI(GLM)",
    "status": "stale",
-   "detail": "最新記事が 263 日前(2026-03-30)— 一覧を拾えていない可能性",
+   "detail": "最新記事が 480 日前(2025-08-25)— 一覧を拾えていない可能性",
    "fail_streak": 0,
-   "latest": "2026-03-30",
-   "days_since_latest": 263,
+   "latest": "2025-08-25",
+   "days_since_latest": 480,
    "source_url": "https://zhipuai.cn/zh/news"
   },
   {
@@ -133,10 +153,10 @@
    "id": "abeja",
    "name": "ABEJA",
    "status": "healthy",
-   "detail": "最新記事 2026-12-02",
+   "detail": "最新記事 2026-12-18",
    "fail_streak": 0,
-   "latest": "2026-12-02",
-   "days_since_latest": 16,
+   "latest": "2026-12-18",
+   "days_since_latest": 0,
    "source_url": "https://www.abejainc.com/news"
   },
   {
@@ -174,7 +194,7 @@
    "name": "Google DeepMind",
    "status": "healthy",
    "detail": "最新記事 2026-12-16",
-   "fail_streak": 0,
+   "fail_streak": 1,
    "latest": "2026-12-16",
    "days_since_latest": 2,
    "source_url": "https://deepmind.google/blog/"
@@ -218,16 +238,6 @@
    "latest": "2026-12-03",
    "days_since_latest": 15,
    "source_url": "https://news.microsoft.com/source/topics/ai/"
-  },
-  {
-   "id": "moonshot",
-   "name": "Moonshot AI(Kimi)",
-   "status": "healthy",
-   "detail": "最新記事 2026-10-24",
-   "fail_streak": 0,
-   "latest": "2026-10-24",
-   "days_since_latest": 55,
-   "source_url": "https://www.kimi.ai/blog/"
   },
   {
    "id": "ntt",
