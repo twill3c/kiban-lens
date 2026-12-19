@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T22:28:52Z",
+ "generated_at": "2026-12-19T05:46:41Z",
  "healthy": 16,
  "total": 23,
  "thresholds": {
@@ -11,60 +11,60 @@
    "id": "deepseek",
    "name": "DeepSeek",
    "status": "failing",
-   "detail": "43 回連続で取得に失敗(最後の成功: 2026-11-23)",
-   "fail_streak": 43,
+   "detail": "44 回連続で取得に失敗(最後の成功: 2026-11-23)",
+   "fail_streak": 44,
    "latest": "2026-11-13",
-   "days_since_latest": 35,
+   "days_since_latest": 36,
    "source_url": "https://api-docs.deepseek.com/news/"
   },
   {
    "id": "tencent",
    "name": "Tencent(混元)",
    "status": "failing",
-   "detail": "53 回連続で取得に失敗(最後の成功: 2026-11-18)",
-   "fail_streak": 53,
+   "detail": "54 回連続で取得に失敗(最後の成功: 2026-11-18)",
+   "fail_streak": 54,
    "latest": "2026-11-16",
-   "days_since_latest": 32,
+   "days_since_latest": 33,
    "source_url": "https://www.tencent.com/zh-cn/newsroom/all-news/"
   },
   {
    "id": "meta",
    "name": "Meta AI",
    "status": "stale",
-   "detail": "最新記事が 144 日前(2026-07-27)— 一覧を拾えていない可能性",
+   "detail": "最新記事が 145 日前(2026-07-27)— 一覧を拾えていない可能性",
    "fail_streak": 0,
    "latest": "2026-07-27",
-   "days_since_latest": 144,
+   "days_since_latest": 145,
    "source_url": "https://ai.meta.com/blog/"
   },
   {
    "id": "moonshot",
    "name": "Moonshot AI(Kimi)",
    "status": "stale",
-   "detail": "最新記事が 140 日前(2026-07-31)— 一覧を拾えていない可能性",
+   "detail": "最新記事が 141 日前(2026-07-31)— 一覧を拾えていない可能性",
    "fail_streak": 0,
    "latest": "2026-07-31",
-   "days_since_latest": 140,
+   "days_since_latest": 141,
    "source_url": "https://www.kimi.ai/blog/"
   },
   {
    "id": "qwen",
    "name": "Alibaba(Qwen)",
    "status": "stale",
-   "detail": "最新記事が 451 日前(2025-09-23)— 一覧を拾えていない可能性",
+   "detail": "最新記事が 452 日前(2025-09-23)— 一覧を拾えていない可能性",
    "fail_streak": 0,
    "latest": "2025-09-23",
-   "days_since_latest": 451,
+   "days_since_latest": 452,
    "source_url": "https://qwen.ai/blog"
   },
   {
    "id": "zhipu",
    "name": "Zhipu AI(GLM)",
    "status": "stale",
-   "detail": "最新記事が 262 日前(2026-03-31)— 一覧を拾えていない可能性",
+   "detail": "最新記事が 263 日前(2026-03-31)— 一覧を拾えていない可能性",
    "fail_streak": 0,
    "latest": "2026-03-31",
-   "days_since_latest": 262,
+   "days_since_latest": 263,
    "source_url": "https://zhipuai.cn/zh/news"
   },
   {
@@ -83,60 +83,60 @@
    "id": "deepseek",
    "name": "DeepSeek",
    "status": "failing",
-   "detail": "43 回連続で取得に失敗(最後の成功: 2026-11-23)",
-   "fail_streak": 43,
+   "detail": "44 回連続で取得に失敗(最後の成功: 2026-11-23)",
+   "fail_streak": 44,
    "latest": "2026-11-13",
-   "days_since_latest": 35,
+   "days_since_latest": 36,
    "source_url": "https://api-docs.deepseek.com/news/"
   },
   {
    "id": "tencent",
    "name": "Tencent(混元)",
    "status": "failing",
-   "detail": "53 回連続で取得に失敗(最後の成功: 2026-11-18)",
-   "fail_streak": 53,
+   "detail": "54 回連続で取得に失敗(最後の成功: 2026-11-18)",
+   "fail_streak": 54,
    "latest": "2026-11-16",
-   "days_since_latest": 32,
+   "days_since_latest": 33,
    "source_url": "https://www.tencent.com/zh-cn/newsroom/all-news/"
   },
   {
    "id": "meta",
    "name": "Meta AI",
    "status": "stale",
-   "detail": "最新記事が 144 日前(2026-07-27)— 一覧を拾えていない可能性",
+   "detail": "最新記事が 145 日前(2026-07-27)— 一覧を拾えていない可能性",
    "fail_streak": 0,
    "latest": "2026-07-27",
-   "days_since_latest": 144,
+   "days_since_latest": 145,
    "source_url": "https://ai.meta.com/blog/"
   },
   {
    "id": "moonshot",
    "name": "Moonshot AI(Kimi)",
    "status": "stale",
-   "detail": "最新記事が 140 日前(2026-07-31)— 一覧を拾えていない可能性",
+   "detail": "最新記事が 141 日前(2026-07-31)— 一覧を拾えていない可能性",
    "fail_streak": 0,
    "latest": "2026-07-31",
-   "days_since_latest": 140,
+   "days_since_latest": 141,
    "source_url": "https://www.kimi.ai/blog/"
   },
   {
    "id": "qwen",
    "name": "Alibaba(Qwen)",
    "status": "stale",
-   "detail": "最新記事が 451 日前(2025-09-23)— 一覧を拾えていない可能性",
+   "detail": "最新記事が 452 日前(2025-09-23)— 一覧を拾えていない可能性",
    "fail_streak": 0,
    "latest": "2025-09-23",
-   "days_since_latest": 451,
+   "days_since_latest": 452,
    "source_url": "https://qwen.ai/blog"
   },
   {
    "id": "zhipu",
    "name": "Zhipu AI(GLM)",
    "status": "stale",
-   "detail": "最新記事が 262 日前(2026-03-31)— 一覧を拾えていない可能性",
+   "detail": "最新記事が 263 日前(2026-03-31)— 一覧を拾えていない可能性",
    "fail_streak": 0,
    "latest": "2026-03-31",
-   "days_since_latest": 262,
+   "days_since_latest": 263,
    "source_url": "https://zhipuai.cn/zh/news"
   },
   {
@@ -156,16 +156,16 @@
    "detail": "最新記事 2026-12-18",
    "fail_streak": 0,
    "latest": "2026-12-18",
-   "days_since_latest": 0,
+   "days_since_latest": 1,
    "source_url": "https://www.abejainc.com/news"
   },
   {
    "id": "anthropic",
    "name": "Anthropic",
    "status": "healthy",
-   "detail": "最新記事 2026-12-17",
+   "detail": "最新記事 2026-12-18",
    "fail_streak": 0,
-   "latest": "2026-12-17",
+   "latest": "2026-12-18",
    "days_since_latest": 1,
    "source_url": "https://www.anthropic.com/news"
   },
@@ -176,16 +176,16 @@
    "detail": "最新記事 2026-09-13",
    "fail_streak": 0,
    "latest": "2026-09-13",
-   "days_since_latest": 96,
+   "days_since_latest": 97,
    "source_url": "https://home.baidu.com/home/index/news_list"
   },
   {
    "id": "cyberagent",
    "name": "CyberAgent(CALM)",
    "status": "healthy",
-   "detail": "最新記事 2026-12-18",
+   "detail": "最新記事 2026-12-19",
    "fail_streak": 0,
-   "latest": "2026-12-18",
+   "latest": "2026-12-19",
    "days_since_latest": 0,
    "source_url": "https://www.cyberagent.co.jp/news/"
   },
@@ -196,7 +196,7 @@
    "detail": "最新記事 2026-12-16",
    "fail_streak": 0,
    "latest": "2026-12-16",
-   "days_since_latest": 2,
+   "days_since_latest": 3,
    "source_url": "https://deepmind.google/blog/"
   },
   {
@@ -206,7 +206,7 @@
    "detail": "最新記事 2026-10-27",
    "fail_streak": 0,
    "latest": "2026-10-27",
-   "days_since_latest": 52,
+   "days_since_latest": 53,
    "source_url": "https://elyza.ai/news"
   },
   {
@@ -216,7 +216,7 @@
    "detail": "最新記事 2026-12-16",
    "fail_streak": 0,
    "latest": "2026-12-16",
-   "days_since_latest": 2,
+   "days_since_latest": 3,
    "source_url": "https://global.fujitsu/ja-jp/pr/news"
   },
   {
@@ -226,7 +226,7 @@
    "detail": "最新記事 2026-12-15",
    "fail_streak": 0,
    "latest": "2026-12-15",
-   "days_since_latest": 3,
+   "days_since_latest": 4,
    "source_url": "https://llm-jp.nii.ac.jp/news/"
   },
   {
@@ -236,7 +236,7 @@
    "detail": "最新記事 2026-12-03",
    "fail_streak": 0,
    "latest": "2026-12-03",
-   "days_since_latest": 15,
+   "days_since_latest": 16,
    "source_url": "https://news.microsoft.com/source/topics/ai/"
   },
   {
@@ -246,7 +246,7 @@
    "detail": "最新記事 2026-12-18",
    "fail_streak": 0,
    "latest": "2026-12-18",
-   "days_since_latest": 0,
+   "days_since_latest": 1,
    "source_url": "https://group.ntt/jp/newsrelease/"
   },
   {
@@ -256,7 +256,7 @@
    "detail": "最新記事 2026-12-18",
    "fail_streak": 0,
    "latest": "2026-12-18",
-   "days_since_latest": 0,
+   "days_since_latest": 1,
    "source_url": "https://openai.com/news/"
   },
   {
@@ -266,7 +266,7 @@
    "detail": "最新記事 2026-12-14",
    "fail_streak": 0,
    "latest": "2026-12-14",
-   "days_since_latest": 4,
+   "days_since_latest": 5,
    "source_url": "https://www.preferred.jp/ja/news/"
   },
   {
@@ -276,7 +276,7 @@
    "detail": "最新記事 2026-12-15",
    "fail_streak": 0,
    "latest": "2026-12-15",
-   "days_since_latest": 3,
+   "days_since_latest": 4,
    "source_url": "https://sakana.ai/blog/"
   },
   {
@@ -286,7 +286,7 @@
    "detail": "最新記事 2026-12-17",
    "fail_streak": 0,
    "latest": "2026-12-17",
-   "days_since_latest": 1,
+   "days_since_latest": 2,
    "source_url": "https://www.sbintuitions.co.jp/news/"
   },
   {
@@ -296,7 +296,7 @@
    "detail": "最新記事 2026-12-17",
    "fail_streak": 0,
    "latest": "2026-12-17",
-   "days_since_latest": 1,
+   "days_since_latest": 2,
    "source_url": "https://stockmark.co.jp/news"
   },
   {
@@ -306,7 +306,7 @@
    "detail": "最新記事 2026-10-22",
    "fail_streak": 0,
    "latest": "2026-10-22",
-   "days_since_latest": 57,
+   "days_since_latest": 58,
    "source_url": "https://x.ai/news"
   }
  ]
