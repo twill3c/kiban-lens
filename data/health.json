@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T12:55:11Z",
+ "generated_at": "2026-12-20T21:57:48Z",
  "healthy": 16,
  "total": 23,
  "thresholds": {
@@ -11,8 +11,8 @@
    "id": "deepseek",
    "name": "DeepSeek",
    "status": "failing",
-   "detail": "49 回連続で取得に失敗(最後の成功: 2026-11-23)",
-   "fail_streak": 49,
+   "detail": "50 回連続で取得に失敗(最後の成功: 2026-11-23)",
+   "fail_streak": 50,
    "latest": "2026-11-13",
    "days_since_latest": 37,
    "source_url": "https://api-docs.deepseek.com/news/"
@@ -21,8 +21,8 @@
    "id": "tencent",
    "name": "Tencent(混元)",
    "status": "failing",
-   "detail": "59 回連続で取得に失敗(最後の成功: 2026-11-18)",
-   "fail_streak": 59,
+   "detail": "60 回連続で取得に失敗(最後の成功: 2026-11-18)",
+   "fail_streak": 60,
    "latest": "2026-11-16",
    "days_since_latest": 34,
    "source_url": "https://www.tencent.com/zh-cn/newsroom/all-news/"
@@ -61,10 +61,10 @@
    "id": "zhipu",
    "name": "Zhipu AI(GLM)",
    "status": "stale",
-   "detail": "最新記事が 264 日前(2026-03-31)— 一覧を拾えていない可能性",
+   "detail": "最新記事が 265 日前(2026-03-30)— 一覧を拾えていない可能性",
    "fail_streak": 0,
-   "latest": "2026-03-31",
-   "days_since_latest": 264,
+   "latest": "2026-03-30",
+   "days_since_latest": 265,
    "source_url": "https://zhipuai.cn/zh/news"
   },
   {
@@ -83,8 +83,8 @@
    "id": "deepseek",
    "name": "DeepSeek",
    "status": "failing",
-   "detail": "49 回連続で取得に失敗(最後の成功: 2026-11-23)",
-   "fail_streak": 49,
+   "detail": "50 回連続で取得に失敗(最後の成功: 2026-11-23)",
+   "fail_streak": 50,
    "latest": "2026-11-13",
    "days_since_latest": 37,
    "source_url": "https://api-docs.deepseek.com/news/"
@@ -93,8 +93,8 @@
    "id": "tencent",
    "name": "Tencent(混元)",
    "status": "failing",
-   "detail": "59 回連続で取得に失敗(最後の成功: 2026-11-18)",
-   "fail_streak": 59,
+   "detail": "60 回連続で取得に失敗(最後の成功: 2026-11-18)",
+   "fail_streak": 60,
    "latest": "2026-11-16",
    "days_since_latest": 34,
    "source_url": "https://www.tencent.com/zh-cn/newsroom/all-news/"
@@ -133,10 +133,10 @@
    "id": "zhipu",
    "name": "Zhipu AI(GLM)",
    "status": "stale",
-   "detail": "最新記事が 264 日前(2026-03-31)— 一覧を拾えていない可能性",
+   "detail": "最新記事が 265 日前(2026-03-30)— 一覧を拾えていない可能性",
    "fail_streak": 0,
-   "latest": "2026-03-31",
-   "days_since_latest": 264,
+   "latest": "2026-03-30",
+   "days_since_latest": 265,
    "source_url": "https://zhipuai.cn/zh/news"
   },
   {
@@ -194,7 +194,7 @@
    "name": "Google DeepMind",
    "status": "healthy",
    "detail": "最新記事 2026-12-16",
-   "fail_streak": 0,
+   "fail_streak": 1,
    "latest": "2026-12-16",
    "days_since_latest": 4,
    "source_url": "https://deepmind.google/blog/"
@@ -234,7 +234,7 @@
    "name": "Microsoft",
    "status": "healthy",
    "detail": "最新記事 2026-12-03",
-   "fail_streak": 2,
+   "fail_streak": 3,
    "latest": "2026-12-03",
    "days_since_latest": 17,
    "source_url": "https://news.microsoft.com/source/topics/ai/"
