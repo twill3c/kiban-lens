@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T06:27:20Z",
+ "generated_at": "2026-12-21T16:18:58Z",
  "healthy": 15,
  "total": 23,
  "thresholds": {
@@ -11,8 +11,8 @@
    "id": "deepseek",
    "name": "DeepSeek",
    "status": "failing",
-   "detail": "51 回連続で取得に失敗(最後の成功: 2026-11-23)",
-   "fail_streak": 51,
+   "detail": "52 回連続で取得に失敗(最後の成功: 2026-11-23)",
+   "fail_streak": 52,
    "latest": "2026-11-13",
    "days_since_latest": 38,
    "source_url": "https://api-docs.deepseek.com/news/"
@@ -21,8 +21,8 @@
    "id": "microsoft",
    "name": "Microsoft",
    "status": "failing",
-   "detail": "4 回連続で取得に失敗(最後の成功: 2026-12-19)",
-   "fail_streak": 4,
+   "detail": "5 回連続で取得に失敗(最後の成功: 2026-12-19)",
+   "fail_streak": 5,
    "latest": "2026-12-03",
    "days_since_latest": 18,
    "source_url": "https://news.microsoft.com/source/topics/ai/"
@@ -31,8 +31,8 @@
    "id": "tencent",
    "name": "Tencent(混元)",
    "status": "failing",
-   "detail": "61 回連続で取得に失敗(最後の成功: 2026-11-18)",
-   "fail_streak": 61,
+   "detail": "62 回連続で取得に失敗(最後の成功: 2026-11-18)",
+   "fail_streak": 62,
    "latest": "2026-11-16",
    "days_since_latest": 35,
    "source_url": "https://www.tencent.com/zh-cn/newsroom/all-news/"
@@ -72,7 +72,7 @@
    "name": "Zhipu AI(GLM)",
    "status": "stale",
    "detail": "最新記事が 265 日前(2026-03-31)— 一覧を拾えていない可能性",
-   "fail_streak": 0,
+   "fail_streak": 1,
    "latest": "2026-03-31",
    "days_since_latest": 265,
    "source_url": "https://zhipuai.cn/zh/news"
@@ -93,8 +93,8 @@
    "id": "deepseek",
    "name": "DeepSeek",
    "status": "failing",
-   "detail": "51 回連続で取得に失敗(最後の成功: 2026-11-23)",
-   "fail_streak": 51,
+   "detail": "52 回連続で取得に失敗(最後の成功: 2026-11-23)",
+   "fail_streak": 52,
    "latest": "2026-11-13",
    "days_since_latest": 38,
    "source_url": "https://api-docs.deepseek.com/news/"
@@ -103,8 +103,8 @@
    "id": "microsoft",
    "name": "Microsoft",
    "status": "failing",
-   "detail": "4 回連続で取得に失敗(最後の成功: 2026-12-19)",
-   "fail_streak": 4,
+   "detail": "5 回連続で取得に失敗(最後の成功: 2026-12-19)",
+   "fail_streak": 5,
    "latest": "2026-12-03",
    "days_since_latest": 18,
    "source_url": "https://news.microsoft.com/source/topics/ai/"
@@ -113,8 +113,8 @@
    "id": "tencent",
    "name": "Tencent(混元)",
    "status": "failing",
-   "detail": "61 回連続で取得に失敗(最後の成功: 2026-11-18)",
-   "fail_streak": 61,
+   "detail": "62 回連続で取得に失敗(最後の成功: 2026-11-18)",
+   "fail_streak": 62,
    "latest": "2026-11-16",
    "days_since_latest": 35,
    "source_url": "https://www.tencent.com/zh-cn/newsroom/all-news/"
@@ -154,7 +154,7 @@
    "name": "Zhipu AI(GLM)",
    "status": "stale",
    "detail": "最新記事が 265 日前(2026-03-31)— 一覧を拾えていない可能性",
-   "fail_streak": 0,
+   "fail_streak": 1,
    "latest": "2026-03-31",
    "days_since_latest": 265,
    "source_url": "https://zhipuai.cn/zh/news"
@@ -214,7 +214,7 @@
    "name": "Google DeepMind",
    "status": "healthy",
    "detail": "最新記事 2026-12-16",
-   "fail_streak": 2,
+   "fail_streak": 0,
    "latest": "2026-12-16",
    "days_since_latest": 5,
    "source_url": "https://deepmind.google/blog/"
@@ -263,10 +263,10 @@
    "id": "openai",
    "name": "OpenAI",
    "status": "healthy",
-   "detail": "最新記事 2026-12-18",
+   "detail": "最新記事 2026-12-21",
    "fail_streak": 0,
-   "latest": "2026-12-18",
-   "days_since_latest": 3,
+   "latest": "2026-12-21",
+   "days_since_latest": 0,
    "source_url": "https://openai.com/news/"
   },
   {
