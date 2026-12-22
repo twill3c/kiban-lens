@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T01:02:34Z",
- "healthy": 15,
+ "generated_at": "2026-12-22T14:40:07Z",
+ "healthy": 16,
  "total": 23,
  "thresholds": {
   "fail_streak_alert": 4,
@@ -11,8 +11,8 @@
    "id": "deepseek",
    "name": "DeepSeek",
    "status": "failing",
-   "detail": "53 回連続で取得に失敗(最後の成功: 2026-11-23)",
-   "fail_streak": 53,
+   "detail": "54 回連続で取得に失敗(最後の成功: 2026-11-23)",
+   "fail_streak": 54,
    "latest": "2026-11-13",
    "days_since_latest": 39,
    "source_url": "https://api-docs.deepseek.com/news/"
@@ -21,8 +21,8 @@
    "id": "microsoft",
    "name": "Microsoft",
    "status": "failing",
-   "detail": "6 回連続で取得に失敗(最後の成功: 2026-12-19)",
-   "fail_streak": 6,
+   "detail": "7 回連続で取得に失敗(最後の成功: 2026-12-19)",
+   "fail_streak": 7,
    "latest": "2026-12-03",
    "days_since_latest": 19,
    "source_url": "https://news.microsoft.com/source/topics/ai/"
@@ -31,8 +31,8 @@
    "id": "tencent",
    "name": "Tencent(混元)",
    "status": "failing",
-   "detail": "63 回連続で取得に失敗(最後の成功: 2026-11-18)",
-   "fail_streak": 63,
+   "detail": "64 回連続で取得に失敗(最後の成功: 2026-11-18)",
+   "fail_streak": 64,
    "latest": "2026-11-16",
    "days_since_latest": 36,
    "source_url": "https://www.tencent.com/zh-cn/newsroom/all-news/"
@@ -46,16 +46,6 @@
    "latest": "2026-07-27",
    "days_since_latest": 148,
    "source_url": "https://ai.meta.com/blog/"
-  },
-  {
-   "id": "moonshot",
-   "name": "Moonshot AI(Kimi)",
-   "status": "stale",
-   "detail": "最新記事が 144 日前(2026-07-31)— 一覧を拾えていない可能性",
-   "fail_streak": 0,
-   "latest": "2026-07-31",
-   "days_since_latest": 144,
-   "source_url": "https://www.kimi.ai/blog/"
   },
   {
    "id": "qwen",
@@ -93,8 +83,8 @@
    "id": "deepseek",
    "name": "DeepSeek",
    "status": "failing",
-   "detail": "53 回連続で取得に失敗(最後の成功: 2026-11-23)",
-   "fail_streak": 53,
+   "detail": "54 回連続で取得に失敗(最後の成功: 2026-11-23)",
+   "fail_streak": 54,
    "latest": "2026-11-13",
    "days_since_latest": 39,
    "source_url": "https://api-docs.deepseek.com/news/"
@@ -103,8 +93,8 @@
    "id": "microsoft",
    "name": "Microsoft",
    "status": "failing",
-   "detail": "6 回連続で取得に失敗(最後の成功: 2026-12-19)",
-   "fail_streak": 6,
+   "detail": "7 回連続で取得に失敗(最後の成功: 2026-12-19)",
+   "fail_streak": 7,
    "latest": "2026-12-03",
    "days_since_latest": 19,
    "source_url": "https://news.microsoft.com/source/topics/ai/"
@@ -113,8 +103,8 @@
    "id": "tencent",
    "name": "Tencent(混元)",
    "status": "failing",
-   "detail": "63 回連続で取得に失敗(最後の成功: 2026-11-18)",
-   "fail_streak": 63,
+   "detail": "64 回連続で取得に失敗(最後の成功: 2026-11-18)",
+   "fail_streak": 64,
    "latest": "2026-11-16",
    "days_since_latest": 36,
    "source_url": "https://www.tencent.com/zh-cn/newsroom/all-news/"
@@ -128,16 +118,6 @@
    "latest": "2026-07-27",
    "days_since_latest": 148,
    "source_url": "https://ai.meta.com/blog/"
-  },
-  {
-   "id": "moonshot",
-   "name": "Moonshot AI(Kimi)",
-   "status": "stale",
-   "detail": "最新記事が 144 日前(2026-07-31)— 一覧を拾えていない可能性",
-   "fail_streak": 0,
-   "latest": "2026-07-31",
-   "days_since_latest": 144,
-   "source_url": "https://www.kimi.ai/blog/"
   },
   {
    "id": "qwen",
@@ -203,20 +183,20 @@
    "id": "cyberagent",
    "name": "CyberAgent(CALM)",
    "status": "healthy",
-   "detail": "最新記事 2026-12-21",
+   "detail": "最新記事 2026-12-22",
    "fail_streak": 0,
-   "latest": "2026-12-21",
-   "days_since_latest": 1,
+   "latest": "2026-12-22",
+   "days_since_latest": 0,
    "source_url": "https://www.cyberagent.co.jp/news/"
   },
   {
    "id": "deepmind",
    "name": "Google DeepMind",
    "status": "healthy",
-   "detail": "最新記事 2026-12-16",
+   "detail": "最新記事 2026-12-22",
    "fail_streak": 0,
-   "latest": "2026-12-16",
-   "days_since_latest": 6,
+   "latest": "2026-12-22",
+   "days_since_latest": 0,
    "source_url": "https://deepmind.google/blog/"
   },
   {
@@ -243,20 +223,30 @@
    "id": "llmjp",
    "name": "LLM-jp(国立情報学研究所)",
    "status": "healthy",
-   "detail": "最新記事 2026-12-15",
+   "detail": "最新記事 2026-12-22",
    "fail_streak": 0,
-   "latest": "2026-12-15",
-   "days_since_latest": 7,
+   "latest": "2026-12-22",
+   "days_since_latest": 0,
    "source_url": "https://llm-jp.nii.ac.jp/news/"
+  },
+  {
+   "id": "moonshot",
+   "name": "Moonshot AI(Kimi)",
+   "status": "healthy",
+   "detail": "最新記事 2026-12-22",
+   "fail_streak": 0,
+   "latest": "2026-12-22",
+   "days_since_latest": 0,
+   "source_url": "https://www.kimi.ai/blog/"
   },
   {
    "id": "ntt",
    "name": "NTT(tsuzumi)",
    "status": "healthy",
-   "detail": "最新記事 2026-12-21",
+   "detail": "最新記事 2026-12-22",
    "fail_streak": 0,
-   "latest": "2026-12-21",
-   "days_since_latest": 1,
+   "latest": "2026-12-22",
+   "days_since_latest": 0,
    "source_url": "https://group.ntt/jp/newsrelease/"
   },
   {

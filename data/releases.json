@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T01:02:34Z",
+ "generated_at": "2026-12-22T14:40:07Z",
  "companies": [
   {
    "id": "openai",
    "name": "OpenAI",
    "source_url": "https://openai.com/news/",
-   "fetched_at": "2026-12-22T01:02:34Z",
+   "fetched_at": "2026-12-22T14:40:07Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T01:02:34Z",
+   "last_ok_at": "2026-12-22T14:40:07Z",
    "items": [
     {
      "title": "Introducing OpenAI Voyager",
@@ -26,14 +26,14 @@
      "date": "2026-12-21"
     },
     {
-     "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-     "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+     "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+     "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
      "date": "2026-12-21"
     },
     {
-     "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-     "url": "https://openai.com/index/human-oversight-of-ai-research",
-     "date": "2026-12-18"
+     "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+     "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+     "date": "2026-12-21"
     }
    ]
   },
@@ -41,10 +41,10 @@
    "id": "anthropic",
    "name": "Anthropic",
    "source_url": "https://www.anthropic.com/news",
-   "fetched_at": "2026-12-22T01:02:34Z",
+   "fetched_at": "2026-12-22T14:40:07Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T01:02:34Z",
+   "last_ok_at": "2026-12-22T14:40:07Z",
    "items": [
     {
      "title": "Announcements",
@@ -77,11 +77,16 @@
    "id": "deepmind",
    "name": "Google DeepMind",
    "source_url": "https://deepmind.google/blog/",
-   "fetched_at": "2026-12-22T01:02:34Z",
+   "fetched_at": "2026-12-22T14:40:07Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T01:02:34Z",
+   "last_ok_at": "2026-12-22T14:40:07Z",
    "items": [
+    {
+     "title": "Bringing real-time security oversight to AI agents",
+     "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+     "date": "2026-12-22"
+    },
     {
      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
@@ -101,11 +106,6 @@
      "title": "How Gemini 4 is helping scientists accelerate their research",
      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
      "date": "2026-12-15"
-    },
-    {
-     "title": "Gemini Decision 2: A frontier decision model",
-     "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-     "date": "2026-12-15"
     }
    ]
   },
@@ -113,10 +113,10 @@
    "id": "meta",
    "name": "Meta AI",
    "source_url": "https://ai.meta.com/blog/",
-   "fetched_at": "2026-12-22T01:02:34Z",
+   "fetched_at": "2026-12-22T14:40:07Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T01:02:34Z",
+   "last_ok_at": "2026-12-22T14:40:07Z",
    "items": [
     {
      "title": "Introducing Muse Spark 1.1",
@@ -149,10 +149,10 @@
    "id": "xai",
    "name": "xAI",
    "source_url": "https://x.ai/news",
-   "fetched_at": "2026-12-22T01:02:34Z",
+   "fetched_at": "2026-12-22T14:40:07Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T01:02:34Z",
+   "last_ok_at": "2026-12-22T14:40:07Z",
    "items": [
     {
      "title": "Introducing Grok 4.7",
@@ -187,7 +187,7 @@
    "source_url": "https://news.microsoft.com/source/topics/ai/",
    "fetched_at": "2026-12-19T21:44:46Z",
    "ok": false,
-   "fail_streak": 6,
+   "fail_streak": 7,
    "last_ok_at": "2026-12-19T21:44:46Z",
    "items": [
     {
@@ -223,7 +223,7 @@
    "source_url": "https://api-docs.deepseek.com/news/",
    "fetched_at": "2026-11-23T08:18:46Z",
    "ok": false,
-   "fail_streak": 53,
+   "fail_streak": 54,
    "last_ok_at": "2026-11-23T08:18:46Z",
    "items": [
     {
@@ -257,10 +257,10 @@
    "id": "qwen",
    "name": "Alibaba(Qwen)",
    "source_url": "https://qwen.ai/blog",
-   "fetched_at": "2026-12-22T01:02:34Z",
+   "fetched_at": "2026-12-22T14:40:07Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T01:02:34Z",
+   "last_ok_at": "2026-12-22T14:40:07Z",
    "items": [
     {
      "title": "Qwen3Guard: Real-time Safety for Your Token Stream",
@@ -293,35 +293,35 @@
    "id": "moonshot",
    "name": "Moonshot AI(Kimi)",
    "source_url": "https://www.kimi.ai/blog/",
-   "fetched_at": "2026-12-22T01:02:34Z",
+   "fetched_at": "2026-12-22T14:40:07Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T01:02:34Z",
+   "last_ok_at": "2026-12-22T14:40:07Z",
    "items": [
+    {
+     "title": "Kimi K3.2 Flash Tech Blog: Cost-Efficient and Fast AI",
+     "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+     "date": "2026-12-22"
+    },
     {
      "title": "Kimi K3.1 Pro Tech Blog: Advancing Open Intelligence",
      "url": "https://www.kimi.ai/blog/kimi-k3-1-pro",
-     "date": ""
+     "date": "2026-10-24"
     },
     {
      "title": "Kimi K3 Tech Blog: Open Frontier Intelligence",
      "url": "https://www.kimi.ai/blog/kimi-k3",
-     "date": "2026-07-31"
+     "date": "2026-07-16"
     },
     {
      "title": "PerceptionBench: Evaluating Atomic Visual Perception in MLLMs",
      "url": "https://www.kimi.ai/blog/perception-bench",
-     "date": "2026-07-22"
+     "date": "2026-07-16"
     },
     {
      "title": "Kimi K2.6 Tech Blog: Advancing Open-Source Coding",
      "url": "https://www.kimi.ai/blog/kimi-k2-6",
      "date": "2026-04-20"
-    },
-    {
-     "title": "Kimi Agent Swarm: 100 Sub-Agents at Scale",
-     "url": "https://www.kimi.ai/blog/agent-swarm",
-     "date": "2026-04-15"
     }
    ]
   },
@@ -329,10 +329,10 @@
    "id": "zhipu",
    "name": "Zhipu AI(GLM)",
    "source_url": "https://zhipuai.cn/zh/news",
-   "fetched_at": "2026-12-22T01:02:34Z",
+   "fetched_at": "2026-12-22T14:40:07Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T01:02:34Z",
+   "last_ok_at": "2026-12-22T14:40:07Z",
    "items": [
     {
      "title": "智谱首份业绩报告发布，探索AGI智能上界",
@@ -357,7 +357,7 @@
     {
      "title": "Agent 新进展：跨 app、跨设备、更多玩法｜智谱 Agent OpenDay",
      "url": "https://zhipuai.cn/zh/news/68",
-     "date": ""
+     "date": "2024-11-29"
     }
    ]
   },
@@ -365,10 +365,10 @@
    "id": "bytedance",
    "name": "ByteDance Seed(豆包)",
    "source_url": "https://seed.bytedance.com/en/blog",
-   "fetched_at": "2026-12-22T01:02:34Z",
+   "fetched_at": "2026-12-22T14:40:07Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T01:02:34Z",
+   "last_ok_at": "2026-12-22T14:40:07Z",
    "items": [
     {
      "title": "Introducing Seed3D 3.0: Finer Detail, More Control",
@@ -401,10 +401,10 @@
    "id": "baidu",
    "name": "Baidu(ERNIE)",
    "source_url": "https://home.baidu.com/home/index/news_list",
-   "fetched_at": "2026-12-22T01:02:34Z",
+   "fetched_at": "2026-12-22T14:40:07Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T01:02:34Z",
+   "last_ok_at": "2026-12-22T14:40:07Z",
    "items": [
     {
      "title": "“期待尽快引入我们国家！”CVF-V20政要团组体验萝卜快跑",
@@ -439,7 +439,7 @@
    "source_url": "https://www.tencent.com/zh-cn/newsroom/all-news/",
    "fetched_at": "2026-11-18T07:58:55Z",
    "ok": false,
-   "fail_streak": 63,
+   "fail_streak": 64,
    "last_ok_at": "2026-11-18T07:58:55Z",
    "items": [
     {
@@ -473,10 +473,10 @@
    "id": "sbintuitions",
    "name": "SB Intuitions",
    "source_url": "https://www.sbintuitions.co.jp/news/",
-   "fetched_at": "2026-12-22T01:02:34Z",
+   "fetched_at": "2026-12-22T14:40:07Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T01:02:34Z",
+   "last_ok_at": "2026-12-22T14:40:07Z",
    "items": [
     {
      "title": "DevRel日記#11 RAG × ASRデモを作ってみた！全てSB Intuitionsのモデルで完結！「声で検索して、声で答えてもらう。」  Part 3",
@@ -509,11 +509,16 @@
    "id": "ntt",
    "name": "NTT(tsuzumi)",
    "source_url": "https://group.ntt/jp/newsrelease/",
-   "fetched_at": "2026-12-22T01:02:34Z",
+   "fetched_at": "2026-12-22T14:40:07Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T01:02:34Z",
+   "last_ok_at": "2026-12-22T14:40:07Z",
    "items": [
+    {
+     "title": "海外スタートアップ協業推進プログラム「NTT Startup Challenge 2026」",
+     "url": "https://group.ntt/jp/newsrelease/2026/12/22/261222a.html",
+     "date": "2026-12-22"
+    },
     {
      "title": "世界初、風力発電風車の無停止点検に向け、ブレード内部を調べる基礎技術を実証 ～ドローンに搭載したミリ波レーダによる内部センシング技術で保守運用の効率化に貢献～",
      "url": "https://group.ntt/jp/newsrelease/2026/12/21/261221b.html",
@@ -533,11 +538,6 @@
      "title": "IOWN APNとクラウド型PLCにより、工場設備からデータセンターまでエンド・ツー・エンドで高速制御の商用提供可能な品質を確認 ～900km相当の遠隔地でも制御応答性能20ms以内を達成、全国各地の工場の一括制御が可能に～",
      "url": "https://group.ntt/jp/newsrelease/2026/12/07/261207a.html",
      "date": "2026-12-07"
-    },
-    {
-     "title": "自己株式の取得状況に関するお知らせ（会社法第165条第2項の規定による定款の定めに基づく自己株式の取得）",
-     "url": "https://group.ntt/jp/newsrelease/2026/12/01/261201b.html",
-     "date": "2026-12-01"
     }
    ]
   },
@@ -545,10 +545,10 @@
    "id": "pfn",
    "name": "Preferred Networks(PLaMo)",
    "source_url": "https://www.preferred.jp/ja/news/",
-   "fetched_at": "2026-12-22T01:02:34Z",
+   "fetched_at": "2026-12-22T14:40:07Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T01:02:34Z",
+   "last_ok_at": "2026-12-22T14:40:07Z",
    "items": [
     {
      "title": "PFN 2028年入社 第3期 新卒採用 募集開始 - 株式会社Preferred Networks",
@@ -581,10 +581,10 @@
    "id": "sakana",
    "name": "Sakana AI",
    "source_url": "https://sakana.ai/blog/",
-   "fetched_at": "2026-12-22T01:02:34Z",
+   "fetched_at": "2026-12-22T14:40:07Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T01:02:34Z",
+   "last_ok_at": "2026-12-22T14:40:07Z",
    "items": [
     {
      "title": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents",
@@ -617,10 +617,10 @@
    "id": "elyza",
    "name": "ELYZA",
    "source_url": "https://elyza.ai/news",
-   "fetched_at": "2026-12-22T01:02:34Z",
+   "fetched_at": "2026-12-22T14:40:07Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T01:02:34Z",
+   "last_ok_at": "2026-12-22T14:40:07Z",
    "items": [
     {
      "title": "フィジカルAIを推進する新会社「ELYZA Robotics」事業開始 〜2030年度までに研究開発へ300億円を投資、ロボット1,000台以上の導入を目指す〜",
@@ -653,11 +653,16 @@
    "id": "llmjp",
    "name": "LLM-jp(国立情報学研究所)",
    "source_url": "https://llm-jp.nii.ac.jp/news/",
-   "fetched_at": "2026-12-22T01:02:34Z",
+   "fetched_at": "2026-12-22T14:40:07Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T01:02:34Z",
+   "last_ok_at": "2026-12-22T14:40:07Z",
    "items": [
+    {
+     "title": "同時双方向日本語音声対話モデル「LLM-jp-Moshi-v1.1」を公開",
+     "url": "https://llmc.nii.ac.jp/topics/20261222/",
+     "date": "2026-12-22"
+    },
     {
      "title": "第35回LLM勉強会",
      "url": "https://llmc.nii.ac.jp/topics/%e7%ac%ac35%e5%9b%9ellm%e5%8b%89%e5%bc%b7%e4%bc%9a/",
@@ -677,11 +682,6 @@
      "title": "EMNLP 2026におけるLLMC関係研究者の発表論文",
      "url": "https://llmc.nii.ac.jp/topics/20261201/",
      "date": "2026-12-01"
-    },
-    {
-     "title": "第17回対話システムシンポジウム 若手優秀賞を受賞",
-     "url": "https://llmc.nii.ac.jp/topics/20261126-1/",
-     "date": "2026-11-26"
     }
    ]
   },
@@ -689,11 +689,21 @@
    "id": "cyberagent",
    "name": "CyberAgent(CALM)",
    "source_url": "https://www.cyberagent.co.jp/news/",
-   "fetched_at": "2026-12-22T01:02:34Z",
+   "fetched_at": "2026-12-22T14:40:07Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T01:02:34Z",
+   "last_ok_at": "2026-12-22T14:40:07Z",
    "items": [
+    {
+     "title": "和田アキ子、オードリー・春日、村田祐基（超特急）ら人気芸能人5名が、総獲得賞金25億円超えのポーカープロに1対1で挑む新番組『Heads Up Dungeon』2026年12月27日（日）夜10時よりABEMAで無料放送決定",
+     "url": "https://www.cyberagent.co.jp/news/detail/id=34109",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "2026年に最も聴かれた楽曲は米津玄師の「IRIS OUT」 AWA年間ランキング2026を発表",
+     "url": "https://www.cyberagent.co.jp/news/detail/id=34103",
+     "date": "2026-12-22"
+    },
     {
      "title": "ABEMAとNFL、日本国内でのNFLライブ配信に関する新たなパートナーシップを発表 ポストシーズン5試合と第61回スーパーボウルを含む計9試合を 日本語実況・解説付きで無料生中継",
      "url": "https://www.cyberagent.co.jp/news/detail/id=34104",
@@ -708,16 +718,6 @@
      "title": "プライズフィギュアブランド「STRAVENTO」、TVアニメ『カグラバチ』の双城厳一のフィギュアを「ジャンプフェスタ2027」で初公開",
      "url": "https://www.cyberagent.co.jp/news/detail/id=34096",
      "date": "2026-12-19"
-    },
-    {
-     "title": "サイバーエージェントが運営する新しい未来のテレビ「ABEMA」、TVアニメ『カグラバチ』を2027年4月3日（土）夜10時30分より無料で地上波同時・世界最速放送",
-     "url": "https://www.cyberagent.co.jp/news/detail/id=34101",
-     "date": "2026-12-19"
-    },
-    {
-     "title": "TVアニメ『カグラバチ』 2027年4月3日から毎週土曜22時30分からテレ東系“ドアニ”枠ほかにて放送開始！※初回10分拡大放送 ABEMAにて地上波同時配信 他配信プラットフォームでも配信開始！",
-     "url": "https://www.cyberagent.co.jp/news/detail/id=34102",
-     "date": "2026-12-19"
     }
    ]
   },
@@ -725,10 +725,10 @@
    "id": "stockmark",
    "name": "Stockmark",
    "source_url": "https://stockmark.co.jp/news",
-   "fetched_at": "2026-12-22T01:02:34Z",
+   "fetched_at": "2026-12-22T14:40:07Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T01:02:34Z",
+   "last_ok_at": "2026-12-22T14:40:07Z",
    "items": [
     {
      "title": "日本を代表する16社がストックマークと「AI-Ready化」を開始『日本企業の暗黙知/社内データ AI-Ready化プロジェクト』",
@@ -761,10 +761,10 @@
    "id": "abeja",
    "name": "ABEJA",
    "source_url": "https://www.abejainc.com/news",
-   "fetched_at": "2026-12-22T01:02:34Z",
+   "fetched_at": "2026-12-22T14:40:07Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T01:02:34Z",
+   "last_ok_at": "2026-12-22T14:40:07Z",
    "items": [
     {
      "title": "ABEJA、富士山マガジンサービス株式の追加取得に関する契約を締結",
@@ -797,10 +797,10 @@
    "id": "fujitsu",
    "name": "富士通(Takane)",
    "source_url": "https://global.fujitsu/ja-jp/pr/news",
-   "fetched_at": "2026-12-22T01:02:34Z",
+   "fetched_at": "2026-12-22T14:40:07Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T01:02:34Z",
+   "last_ok_at": "2026-12-22T14:40:07Z",
    "items": [
     {
      "title": "富士通のSAPデリバリー知見とAIエージェント、SAPの技術を融合し、デリバリーサービスのスピードおよび品質向上を実現する「AI-Driven SAP Deliveryモデル」の確立を推進",
