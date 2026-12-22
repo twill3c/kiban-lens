@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T14:40:07Z",
- "healthy": 16,
+ "generated_at": "2026-12-22T23:35:53Z",
+ "healthy": 17,
  "total": 23,
  "thresholds": {
   "fail_streak_alert": 4,
@@ -11,28 +11,18 @@
    "id": "deepseek",
    "name": "DeepSeek",
    "status": "failing",
-   "detail": "54 回連続で取得に失敗(最後の成功: 2026-11-23)",
-   "fail_streak": 54,
+   "detail": "55 回連続で取得に失敗(最後の成功: 2026-11-23)",
+   "fail_streak": 55,
    "latest": "2026-11-13",
    "days_since_latest": 39,
    "source_url": "https://api-docs.deepseek.com/news/"
   },
   {
-   "id": "microsoft",
-   "name": "Microsoft",
-   "status": "failing",
-   "detail": "7 回連続で取得に失敗(最後の成功: 2026-12-19)",
-   "fail_streak": 7,
-   "latest": "2026-12-03",
-   "days_since_latest": 19,
-   "source_url": "https://news.microsoft.com/source/topics/ai/"
-  },
-  {
    "id": "tencent",
    "name": "Tencent(混元)",
    "status": "failing",
-   "detail": "64 回連続で取得に失敗(最後の成功: 2026-11-18)",
-   "fail_streak": 64,
+   "detail": "65 回連続で取得に失敗(最後の成功: 2026-11-18)",
+   "fail_streak": 65,
    "latest": "2026-11-16",
    "days_since_latest": 36,
    "source_url": "https://www.tencent.com/zh-cn/newsroom/all-news/"
@@ -83,28 +73,18 @@
    "id": "deepseek",
    "name": "DeepSeek",
    "status": "failing",
-   "detail": "54 回連続で取得に失敗(最後の成功: 2026-11-23)",
-   "fail_streak": 54,
+   "detail": "55 回連続で取得に失敗(最後の成功: 2026-11-23)",
+   "fail_streak": 55,
    "latest": "2026-11-13",
    "days_since_latest": 39,
    "source_url": "https://api-docs.deepseek.com/news/"
   },
   {
-   "id": "microsoft",
-   "name": "Microsoft",
-   "status": "failing",
-   "detail": "7 回連続で取得に失敗(最後の成功: 2026-12-19)",
-   "fail_streak": 7,
-   "latest": "2026-12-03",
-   "days_since_latest": 19,
-   "source_url": "https://news.microsoft.com/source/topics/ai/"
-  },
-  {
    "id": "tencent",
    "name": "Tencent(混元)",
    "status": "failing",
-   "detail": "64 回連続で取得に失敗(最後の成功: 2026-11-18)",
-   "fail_streak": 64,
+   "detail": "65 回連続で取得に失敗(最後の成功: 2026-11-18)",
+   "fail_streak": 65,
    "latest": "2026-11-16",
    "days_since_latest": 36,
    "source_url": "https://www.tencent.com/zh-cn/newsroom/all-news/"
@@ -194,7 +174,7 @@
    "name": "Google DeepMind",
    "status": "healthy",
    "detail": "最新記事 2026-12-22",
-   "fail_streak": 0,
+   "fail_streak": 1,
    "latest": "2026-12-22",
    "days_since_latest": 0,
    "source_url": "https://deepmind.google/blog/"
@@ -230,6 +210,16 @@
    "source_url": "https://llm-jp.nii.ac.jp/news/"
   },
   {
+   "id": "microsoft",
+   "name": "Microsoft",
+   "status": "healthy",
+   "detail": "最新記事 2026-12-03",
+   "fail_streak": 0,
+   "latest": "2026-12-03",
+   "days_since_latest": 19,
+   "source_url": "https://news.microsoft.com/source/topics/ai/"
+  },
+  {
    "id": "moonshot",
    "name": "Moonshot AI(Kimi)",
    "status": "healthy",
@@ -253,10 +243,10 @@
    "id": "openai",
    "name": "OpenAI",
    "status": "healthy",
-   "detail": "最新記事 2026-12-21",
+   "detail": "最新記事 2026-12-22",
    "fail_streak": 0,
-   "latest": "2026-12-21",
-   "days_since_latest": 1,
+   "latest": "2026-12-22",
+   "days_since_latest": 0,
    "source_url": "https://openai.com/news/"
   },
   {

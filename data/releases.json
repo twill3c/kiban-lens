@@ -1,15 +1,30 @@
 {
- "generated_at": "2026-12-22T14:40:07Z",
+ "generated_at": "2026-12-22T23:35:53Z",
  "companies": [
   {
    "id": "openai",
    "name": "OpenAI",
    "source_url": "https://openai.com/news/",
-   "fetched_at": "2026-12-22T14:40:07Z",
+   "fetched_at": "2026-12-22T23:35:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T14:40:07Z",
+   "last_ok_at": "2026-12-22T23:35:53Z",
    "items": [
+    {
+     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+     "url": "https://openai.com/index/chatgpt-financial-services-updates",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "An update on OpenAI’s approach to safety cases",
+     "url": "https://openai.com/index/openai-safety-cases-update",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Opening an OpenAI Office in Canada",
+     "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+     "date": "2026-12-22"
+    },
     {
      "title": "Introducing OpenAI Voyager",
      "url": "https://openai.com/index/voyager",
@@ -19,21 +34,6 @@
      "title": "GPT-Ada helps physicists make progress on decades-old problems",
      "url": "https://openai.com/index/gpt-ada-physics",
      "date": "2026-12-21"
-    },
-    {
-     "title": "The next generation of game development",
-     "url": "https://openai.com/index/next-generation-game-development",
-     "date": "2026-12-21"
-    },
-    {
-     "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-     "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-     "date": "2026-12-21"
-    },
-    {
-     "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-     "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-     "date": "2026-12-21"
     }
    ]
   },
@@ -41,10 +41,10 @@
    "id": "anthropic",
    "name": "Anthropic",
    "source_url": "https://www.anthropic.com/news",
-   "fetched_at": "2026-12-22T14:40:07Z",
+   "fetched_at": "2026-12-22T23:35:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T14:40:07Z",
+   "last_ok_at": "2026-12-22T23:35:53Z",
    "items": [
     {
      "title": "Announcements",
@@ -78,8 +78,8 @@
    "name": "Google DeepMind",
    "source_url": "https://deepmind.google/blog/",
    "fetched_at": "2026-12-22T14:40:07Z",
-   "ok": true,
-   "fail_streak": 0,
+   "ok": false,
+   "fail_streak": 1,
    "last_ok_at": "2026-12-22T14:40:07Z",
    "items": [
     {
@@ -113,10 +113,10 @@
    "id": "meta",
    "name": "Meta AI",
    "source_url": "https://ai.meta.com/blog/",
-   "fetched_at": "2026-12-22T14:40:07Z",
+   "fetched_at": "2026-12-22T23:35:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T14:40:07Z",
+   "last_ok_at": "2026-12-22T23:35:53Z",
    "items": [
     {
      "title": "Introducing Muse Spark 1.1",
@@ -149,10 +149,10 @@
    "id": "xai",
    "name": "xAI",
    "source_url": "https://x.ai/news",
-   "fetched_at": "2026-12-22T14:40:07Z",
+   "fetched_at": "2026-12-22T23:35:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T14:40:07Z",
+   "last_ok_at": "2026-12-22T23:35:53Z",
    "items": [
     {
      "title": "Introducing Grok 4.7",
@@ -185,10 +185,10 @@
    "id": "microsoft",
    "name": "Microsoft",
    "source_url": "https://news.microsoft.com/source/topics/ai/",
-   "fetched_at": "2026-12-19T21:44:46Z",
-   "ok": false,
-   "fail_streak": 7,
-   "last_ok_at": "2026-12-19T21:44:46Z",
+   "fetched_at": "2026-12-22T23:35:53Z",
+   "ok": true,
+   "fail_streak": 0,
+   "last_ok_at": "2026-12-22T23:35:53Z",
    "items": [
     {
      "title": "A philosopher’s take on AI: Responsibility must rest in human hands",
@@ -223,7 +223,7 @@
    "source_url": "https://api-docs.deepseek.com/news/",
    "fetched_at": "2026-11-23T08:18:46Z",
    "ok": false,
-   "fail_streak": 54,
+   "fail_streak": 55,
    "last_ok_at": "2026-11-23T08:18:46Z",
    "items": [
     {
@@ -257,10 +257,10 @@
    "id": "qwen",
    "name": "Alibaba(Qwen)",
    "source_url": "https://qwen.ai/blog",
-   "fetched_at": "2026-12-22T14:40:07Z",
+   "fetched_at": "2026-12-22T23:35:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T14:40:07Z",
+   "last_ok_at": "2026-12-22T23:35:53Z",
    "items": [
     {
      "title": "Qwen3Guard: Real-time Safety for Your Token Stream",
@@ -293,10 +293,10 @@
    "id": "moonshot",
    "name": "Moonshot AI(Kimi)",
    "source_url": "https://www.kimi.ai/blog/",
-   "fetched_at": "2026-12-22T14:40:07Z",
+   "fetched_at": "2026-12-22T23:35:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T14:40:07Z",
+   "last_ok_at": "2026-12-22T23:35:53Z",
    "items": [
     {
      "title": "Kimi K3.2 Flash Tech Blog: Cost-Efficient and Fast AI",
@@ -329,10 +329,10 @@
    "id": "zhipu",
    "name": "Zhipu AI(GLM)",
    "source_url": "https://zhipuai.cn/zh/news",
-   "fetched_at": "2026-12-22T14:40:07Z",
+   "fetched_at": "2026-12-22T23:35:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T14:40:07Z",
+   "last_ok_at": "2026-12-22T23:35:53Z",
    "items": [
     {
      "title": "智谱首份业绩报告发布，探索AGI智能上界",
@@ -365,10 +365,10 @@
    "id": "bytedance",
    "name": "ByteDance Seed(豆包)",
    "source_url": "https://seed.bytedance.com/en/blog",
-   "fetched_at": "2026-12-22T14:40:07Z",
+   "fetched_at": "2026-12-22T23:35:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T14:40:07Z",
+   "last_ok_at": "2026-12-22T23:35:53Z",
    "items": [
     {
      "title": "Introducing Seed3D 3.0: Finer Detail, More Control",
@@ -401,10 +401,10 @@
    "id": "baidu",
    "name": "Baidu(ERNIE)",
    "source_url": "https://home.baidu.com/home/index/news_list",
-   "fetched_at": "2026-12-22T14:40:07Z",
+   "fetched_at": "2026-12-22T23:35:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T14:40:07Z",
+   "last_ok_at": "2026-12-22T23:35:53Z",
    "items": [
     {
      "title": "“期待尽快引入我们国家！”CVF-V20政要团组体验萝卜快跑",
@@ -439,7 +439,7 @@
    "source_url": "https://www.tencent.com/zh-cn/newsroom/all-news/",
    "fetched_at": "2026-11-18T07:58:55Z",
    "ok": false,
-   "fail_streak": 64,
+   "fail_streak": 65,
    "last_ok_at": "2026-11-18T07:58:55Z",
    "items": [
     {
@@ -473,10 +473,10 @@
    "id": "sbintuitions",
    "name": "SB Intuitions",
    "source_url": "https://www.sbintuitions.co.jp/news/",
-   "fetched_at": "2026-12-22T14:40:07Z",
+   "fetched_at": "2026-12-22T23:35:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T14:40:07Z",
+   "last_ok_at": "2026-12-22T23:35:53Z",
    "items": [
     {
      "title": "DevRel日記#11 RAG × ASRデモを作ってみた！全てSB Intuitionsのモデルで完結！「声で検索して、声で答えてもらう。」  Part 3",
@@ -509,10 +509,10 @@
    "id": "ntt",
    "name": "NTT(tsuzumi)",
    "source_url": "https://group.ntt/jp/newsrelease/",
-   "fetched_at": "2026-12-22T14:40:07Z",
+   "fetched_at": "2026-12-22T23:35:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T14:40:07Z",
+   "last_ok_at": "2026-12-22T23:35:53Z",
    "items": [
     {
      "title": "海外スタートアップ協業推進プログラム「NTT Startup Challenge 2026」",
@@ -545,10 +545,10 @@
    "id": "pfn",
    "name": "Preferred Networks(PLaMo)",
    "source_url": "https://www.preferred.jp/ja/news/",
-   "fetched_at": "2026-12-22T14:40:07Z",
+   "fetched_at": "2026-12-22T23:35:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T14:40:07Z",
+   "last_ok_at": "2026-12-22T23:35:53Z",
    "items": [
     {
      "title": "PFN 2028年入社 第3期 新卒採用 募集開始 - 株式会社Preferred Networks",
@@ -581,10 +581,10 @@
    "id": "sakana",
    "name": "Sakana AI",
    "source_url": "https://sakana.ai/blog/",
-   "fetched_at": "2026-12-22T14:40:07Z",
+   "fetched_at": "2026-12-22T23:35:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T14:40:07Z",
+   "last_ok_at": "2026-12-22T23:35:53Z",
    "items": [
     {
      "title": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents",
@@ -617,10 +617,10 @@
    "id": "elyza",
    "name": "ELYZA",
    "source_url": "https://elyza.ai/news",
-   "fetched_at": "2026-12-22T14:40:07Z",
+   "fetched_at": "2026-12-22T23:35:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T14:40:07Z",
+   "last_ok_at": "2026-12-22T23:35:53Z",
    "items": [
     {
      "title": "フィジカルAIを推進する新会社「ELYZA Robotics」事業開始 〜2030年度までに研究開発へ300億円を投資、ロボット1,000台以上の導入を目指す〜",
@@ -653,10 +653,10 @@
    "id": "llmjp",
    "name": "LLM-jp(国立情報学研究所)",
    "source_url": "https://llm-jp.nii.ac.jp/news/",
-   "fetched_at": "2026-12-22T14:40:07Z",
+   "fetched_at": "2026-12-22T23:35:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T14:40:07Z",
+   "last_ok_at": "2026-12-22T23:35:53Z",
    "items": [
     {
      "title": "同時双方向日本語音声対話モデル「LLM-jp-Moshi-v1.1」を公開",
@@ -689,10 +689,10 @@
    "id": "cyberagent",
    "name": "CyberAgent(CALM)",
    "source_url": "https://www.cyberagent.co.jp/news/",
-   "fetched_at": "2026-12-22T14:40:07Z",
+   "fetched_at": "2026-12-22T23:35:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T14:40:07Z",
+   "last_ok_at": "2026-12-22T23:35:53Z",
    "items": [
     {
      "title": "和田アキ子、オードリー・春日、村田祐基（超特急）ら人気芸能人5名が、総獲得賞金25億円超えのポーカープロに1対1で挑む新番組『Heads Up Dungeon』2026年12月27日（日）夜10時よりABEMAで無料放送決定",
@@ -725,10 +725,10 @@
    "id": "stockmark",
    "name": "Stockmark",
    "source_url": "https://stockmark.co.jp/news",
-   "fetched_at": "2026-12-22T14:40:07Z",
+   "fetched_at": "2026-12-22T23:35:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T14:40:07Z",
+   "last_ok_at": "2026-12-22T23:35:53Z",
    "items": [
     {
      "title": "日本を代表する16社がストックマークと「AI-Ready化」を開始『日本企業の暗黙知/社内データ AI-Ready化プロジェクト』",
@@ -761,10 +761,10 @@
    "id": "abeja",
    "name": "ABEJA",
    "source_url": "https://www.abejainc.com/news",
-   "fetched_at": "2026-12-22T14:40:07Z",
+   "fetched_at": "2026-12-22T23:35:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T14:40:07Z",
+   "last_ok_at": "2026-12-22T23:35:53Z",
    "items": [
     {
      "title": "ABEJA、富士山マガジンサービス株式の追加取得に関する契約を締結",
@@ -797,10 +797,10 @@
    "id": "fujitsu",
    "name": "富士通(Takane)",
    "source_url": "https://global.fujitsu/ja-jp/pr/news",
-   "fetched_at": "2026-12-22T14:40:07Z",
+   "fetched_at": "2026-12-22T23:35:53Z",
    "ok": true,
    "fail_streak": 0,
-   "last_ok_at": "2026-12-22T14:40:07Z",
+   "last_ok_at": "2026-12-22T23:35:53Z",
    "items": [
     {
      "title": "富士通のSAPデリバリー知見とAIエージェント、SAPの技術を融合し、デリバリーサービスのスピードおよび品質向上を実現する「AI-Driven SAP Deliveryモデル」の確立を推進",
