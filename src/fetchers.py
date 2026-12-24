@@ -110,7 +110,10 @@ def _dedupe_keep_order(urls: list[str]) -> list[str]:
 def fetch_feed(company: dict, get) -> list[dict]:
     raw = get(company["primary_url"], PROJECT_UA)
     items = parse_feed(raw)[: MAX_ITEMS]
-    return [{"title": i["title"], "url": i["url"], "date": i["date"]} for i in items]
+    # 相対リンクを載せるフィードがある(Sakana AI)。そのまま出すと自サイト内の 404 になる
+    base = company["source_url"]
+    return [{"title": i["title"], "url": absolutize(base, i["url"]) if i["url"] else "",
+             "date": i["date"]} for i in items]
 
 
 def render_page(url: str, ua: str = BROWSER_UA, wait_ms: int = 4000,

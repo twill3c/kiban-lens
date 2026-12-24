@@ -122,3 +122,16 @@ def test_title_re_override():
     def get(url, ua):
         return (listing if url.endswith("/list") else article).encode()
     assert fetch_html(co, get)[0]["title"] == "Introducing Seedance 2.5"
+
+
+def test_feed_relative_links_are_absolutized():
+    """相対リンクのフィード(Sakana AI)が自サイト内リンクとして出ないこと。絶対 URL は変えない。"""
+    from src.fetchers import fetch_feed
+
+    raw = ("<rss><channel>"
+           "<item><title>a</title><link>/dena-marlin/</link></item>"
+           "<item><title>b</title><link>https://sakana.ai/x/?a=1</link></item>"
+           "</channel></rss>").encode("utf-8")
+    co = {"primary_url": "https://sakana.ai/feed.xml", "source_url": "https://sakana.ai/blog/"}
+    assert [i["url"] for i in fetch_feed(co, lambda url, ua: raw)] == [
+        "https://sakana.ai/dena-marlin/", "https://sakana.ai/x/?a=1"]
