@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30T07:22:46Z",
- "healthy": 17,
+ "generated_at": "2026-12-30T19:56:19Z",
+ "healthy": 18,
  "total": 23,
  "thresholds": {
   "fail_streak_alert": 4,
@@ -11,8 +11,8 @@
    "id": "deepseek",
    "name": "DeepSeek",
    "status": "failing",
-   "detail": "74 回連続で取得に失敗(最後の成功: 2026-11-23)",
-   "fail_streak": 74,
+   "detail": "75 回連続で取得に失敗(最後の成功: 2026-11-23)",
+   "fail_streak": 75,
    "latest": "2026-11-13",
    "days_since_latest": 47,
    "source_url": "https://api-docs.deepseek.com/news/"
@@ -21,8 +21,8 @@
    "id": "tencent",
    "name": "Tencent(混元)",
    "status": "failing",
-   "detail": "84 回連続で取得に失敗(最後の成功: 2026-11-18)",
-   "fail_streak": 84,
+   "detail": "85 回連続で取得に失敗(最後の成功: 2026-11-18)",
+   "fail_streak": 85,
    "latest": "2026-11-16",
    "days_since_latest": 44,
    "source_url": "https://www.tencent.com/zh-cn/newsroom/all-news/"
@@ -56,16 +56,6 @@
    "latest": "2026-03-31",
    "days_since_latest": 274,
    "source_url": "https://zhipuai.cn/zh/news"
-  },
-  {
-   "id": "bytedance",
-   "name": "ByteDance Seed(豆包)",
-   "status": "undated",
-   "detail": "取得できているが日付が 1 件も取れない",
-   "fail_streak": 0,
-   "latest": "",
-   "days_since_latest": null,
-   "source_url": "https://seed.bytedance.com/en/blog"
   }
  ],
  "companies": [
@@ -73,8 +63,8 @@
    "id": "deepseek",
    "name": "DeepSeek",
    "status": "failing",
-   "detail": "74 回連続で取得に失敗(最後の成功: 2026-11-23)",
-   "fail_streak": 74,
+   "detail": "75 回連続で取得に失敗(最後の成功: 2026-11-23)",
+   "fail_streak": 75,
    "latest": "2026-11-13",
    "days_since_latest": 47,
    "source_url": "https://api-docs.deepseek.com/news/"
@@ -83,8 +73,8 @@
    "id": "tencent",
    "name": "Tencent(混元)",
    "status": "failing",
-   "detail": "84 回連続で取得に失敗(最後の成功: 2026-11-18)",
-   "fail_streak": 84,
+   "detail": "85 回連続で取得に失敗(最後の成功: 2026-11-18)",
+   "fail_streak": 85,
    "latest": "2026-11-16",
    "days_since_latest": 44,
    "source_url": "https://www.tencent.com/zh-cn/newsroom/all-news/"
@@ -118,16 +108,6 @@
    "latest": "2026-03-31",
    "days_since_latest": 274,
    "source_url": "https://zhipuai.cn/zh/news"
-  },
-  {
-   "id": "bytedance",
-   "name": "ByteDance Seed(豆包)",
-   "status": "undated",
-   "detail": "取得できているが日付が 1 件も取れない",
-   "fail_streak": 0,
-   "latest": "",
-   "days_since_latest": null,
-   "source_url": "https://seed.bytedance.com/en/blog"
   },
   {
    "id": "abeja",
@@ -160,6 +140,16 @@
    "source_url": "https://home.baidu.com/home/index/news_list"
   },
   {
+   "id": "bytedance",
+   "name": "ByteDance Seed(豆包)",
+   "status": "healthy",
+   "detail": "最新記事 2026-12-15",
+   "fail_streak": 0,
+   "latest": "2026-12-15",
+   "days_since_latest": 15,
+   "source_url": "https://seed.bytedance.com/en/blog"
+  },
+  {
    "id": "cyberagent",
    "name": "CyberAgent(CALM)",
    "status": "healthy",
@@ -174,7 +164,7 @@
    "name": "Google DeepMind",
    "status": "healthy",
    "detail": "最新記事 2026-12-27",
-   "fail_streak": 2,
+   "fail_streak": 0,
    "latest": "2026-12-27",
    "days_since_latest": 3,
    "source_url": "https://deepmind.google/blog/"
