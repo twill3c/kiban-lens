@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T07:42:15Z",
+ "generated_at": "2027-01-01T20:32:59Z",
  "healthy": 18,
  "total": 23,
  "thresholds": {
@@ -11,8 +11,8 @@
    "id": "deepseek",
    "name": "DeepSeek",
    "status": "failing",
-   "detail": "78 回連続で取得に失敗(最後の成功: 2026-11-23)",
-   "fail_streak": 78,
+   "detail": "79 回連続で取得に失敗(最後の成功: 2026-11-23)",
+   "fail_streak": 79,
    "latest": "2026-11-13",
    "days_since_latest": 49,
    "source_url": "https://api-docs.deepseek.com/news/"
@@ -21,8 +21,8 @@
    "id": "tencent",
    "name": "Tencent(混元)",
    "status": "failing",
-   "detail": "88 回連続で取得に失敗(最後の成功: 2026-11-18)",
-   "fail_streak": 88,
+   "detail": "89 回連続で取得に失敗(最後の成功: 2026-11-18)",
+   "fail_streak": 89,
    "latest": "2026-11-16",
    "days_since_latest": 46,
    "source_url": "https://www.tencent.com/zh-cn/newsroom/all-news/"
@@ -63,8 +63,8 @@
    "id": "deepseek",
    "name": "DeepSeek",
    "status": "failing",
-   "detail": "78 回連続で取得に失敗(最後の成功: 2026-11-23)",
-   "fail_streak": 78,
+   "detail": "79 回連続で取得に失敗(最後の成功: 2026-11-23)",
+   "fail_streak": 79,
    "latest": "2026-11-13",
    "days_since_latest": 49,
    "source_url": "https://api-docs.deepseek.com/news/"
@@ -73,8 +73,8 @@
    "id": "tencent",
    "name": "Tencent(混元)",
    "status": "failing",
-   "detail": "88 回連続で取得に失敗(最後の成功: 2026-11-18)",
-   "fail_streak": 88,
+   "detail": "89 回連続で取得に失敗(最後の成功: 2026-11-18)",
+   "fail_streak": 89,
    "latest": "2026-11-16",
    "days_since_latest": 46,
    "source_url": "https://www.tencent.com/zh-cn/newsroom/all-news/"
@@ -134,7 +134,7 @@
    "name": "Baidu(ERNIE)",
    "status": "healthy",
    "detail": "最新記事 2026-11-24",
-   "fail_streak": 2,
+   "fail_streak": 3,
    "latest": "2026-11-24",
    "days_since_latest": 38,
    "source_url": "https://home.baidu.com/home/index/news_list"
@@ -164,7 +164,7 @@
    "name": "Google DeepMind",
    "status": "healthy",
    "detail": "最新記事 2026-12-27",
-   "fail_streak": 3,
+   "fail_streak": 0,
    "latest": "2026-12-27",
    "days_since_latest": 5,
    "source_url": "https://deepmind.google/blog/"
